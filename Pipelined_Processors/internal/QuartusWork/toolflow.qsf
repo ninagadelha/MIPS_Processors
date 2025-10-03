@@ -1,0 +1,53 @@
+
+#
+# CprE 381 Generated Quartus Settings File
+#
+
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE115F29C7
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 21.1.1
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "19:07:08  JANUARY 28, 2019"
+set_global_assignment -name LAST_QUARTUS_VERSION "21.1.1 Standard Edition"
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_global_assignment -name TOP_LEVEL_ENTITY MIPS_Processor
+set_global_assignment -name VHDL_INPUT_VERSION VHDL_2008
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/ALU/ALU_Logic.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/ALU/ALU_with_Immediate.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/ALU/AddSub_N.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/ALU/FullAdder.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/ALU/FullAdder_N.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/ALU/MIPS_ALU.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/ALU/load_handler.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/ALU/tb_ALU_Logic.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/ALU/tb_MIPS_ALU.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/ALU/tb_load_handler.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/BarrelShifter/barrel_shifter.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/BarrelShifter/tb_barrel_shifter.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/Basic Pipeline Processor/MIPS_processor.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/Basic Pipeline Processor/equal_nbit.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/ControlLogic/controlLogic.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/ControlLogic/tb_controlLogic.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/Extender/MIPS_Ext.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/FetchLogic/fetchLogic.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/FetchLogic/tb_fetchLogic.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/LowLevel/andg2.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/LowLevel/invg.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/LowLevel/mux2t1.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/LowLevel/mux2t1_N.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/LowLevel/mux2to1_N.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/LowLevel/notgn.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/LowLevel/org2.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/LowLevel/xorg2.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/MIPS_types.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/Memory/Mem_Data.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/Memory/Mem_Inst.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/ProgramCounter/PC.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/ProgramCounter/tb_PC.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/RegisterFile/MIPS_RegFile.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/RegisterFile/Nbit_Register.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/RegisterFile/decoder_5to32.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/RegisterFile/dffg.vhd"
+set_global_assignment -name VHDL_FILE "/home/ngadelha/CPRE_3810/proj_p2/proj/src/RegisterFile/mux_32to1.vhd"

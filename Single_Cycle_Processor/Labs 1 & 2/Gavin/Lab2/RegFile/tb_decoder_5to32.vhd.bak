@@ -1,0 +1,18 @@
+-------------------------------------------------------------------------
+-- Gavin Bunker
+-- Department of Electrical and Computer Engineering
+-- Iowa State University
+-------------------------------------------------------------------------
+
+
+--  tb_decoder_5to32.vhd
+-------------------------------------------------------------------------
+-- DESCRIPTION: This file contains an implementation of a
+-- 5to32 bit decoder
+--
+--
+-- NOTES:
+-- 2/20/25::Design created.
+-------------------------------------------------------------------------
+library IEEE;
+use IEEE.std_logic_1164.all;

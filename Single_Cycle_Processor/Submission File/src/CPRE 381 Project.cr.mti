@@ -1,0 +1,285 @@
+/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/ALU_Logic.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/ALU_Logic.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ALU_Logic
+-- Compiling architecture Behavioral of ALU_Logic
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/FullAdder_N.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/FullAdder_N.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity FullAdder_N
+-- Compiling architecture structural of FullAdder_N
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/TopLevel/MIPS_Processor.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/TopLevel/MIPS_Processor.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package MIPS_types
+-- Compiling entity MIPS_Processor
+-- Compiling architecture structure of MIPS_Processor
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/MIPS_RegFile.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/MIPS_RegFile.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity MIPS_RegFile
+-- Compiling architecture structural of MIPS_RegFile
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/ALU_with_Immediate.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/ALU_with_Immediate.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ALU_with_Immediate
+-- Compiling architecture structural of ALU_with_Immediate
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ControlLogic/controlLogic.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ControlLogic/controlLogic.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity controlLogic
+-- Compiling architecture mixed of controlLogic
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_ALU_Logic.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_ALU_Logic.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity tb_ALU_Logic
+-- Compiling architecture behavior of tb_ALU_Logic
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ProgramCounter/tb_PC.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ProgramCounter/tb_PC.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity tb_PC
+-- Compiling architecture mixed of tb_PC
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/Mem_Data.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/Mem_Data.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity Mem_Data
+-- Compiling architecture rtl of Mem_Data
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/BarrelShifter/barrel_shifter.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/BarrelShifter/barrel_shifter.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity barrel_shifter
+-- Compiling architecture structural of barrel_shifter
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_MIPS_ALU.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_MIPS_ALU.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity tb_MIPS_ALU
+-- Compiling architecture behavior of tb_MIPS_ALU
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/AddSub_N.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/AddSub_N.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity AddSub_N
+-- Compiling architecture structural of AddSub_N
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ProgramCounter/PC.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ProgramCounter/PC.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity PC
+-- Compiling architecture mixed of PC
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ControlLogic/tb_controlLogic.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ControlLogic/tb_controlLogic.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity tb_controlLogic
+-- Compiling architecture mixed of tb_controlLogic
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/mux2t1.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/mux2t1.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity mux2t1
+-- Compiling architecture structural of mux2t1
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/MIPS_ALU.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/MIPS_ALU.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity MIPS_ALU
+-- Compiling architecture structural of MIPS_ALU
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_load_handler.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_load_handler.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity tb_load_handler
+-- Compiling architecture behavior of tb_load_handler
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/dffg.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/dffg.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity dffg
+-- Compiling architecture mixed of dffg
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/xorg2.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/xorg2.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity xorg2
+-- Compiling architecture dataflow of xorg2
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/org2.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/org2.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity org2
+-- Compiling architecture dataflow of org2
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/FetchLogic/tb_fetchLogic.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/FetchLogic/tb_fetchLogic.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity tb_fetchLogic
+-- Compiling architecture mixed of tb_fetchLogic
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/Mem_Inst.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/Mem_Inst.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity Mem_Inst
+-- Compiling architecture rtl of Mem_Inst
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/FullAdder.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/FullAdder.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity FullAdder
+-- Compiling architecture structural of FullAdder
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/Nbit_Register.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/Nbit_Register.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity Nbit_Register
+-- Compiling architecture structural of Nbit_Register
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/invg.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/invg.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity invg
+-- Compiling architecture dataflow of invg
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/andg2.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/andg2.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity andg2
+-- Compiling architecture dataflow of andg2
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/BarrelShifter/tb_barrel_shifter.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/BarrelShifter/tb_barrel_shifter.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity tb_barrel_shifter
+-- Compiling architecture behavior of tb_barrel_shifter
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/mux_32to1.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/mux_32to1.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity mux_32to1
+-- Compiling architecture dataflow of mux_32to1
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/decoder_5to32.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/decoder_5to32.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity decoder_5to32
+-- Compiling architecture dataflow of decoder_5to32
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/load_handler.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/load_handler.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity load_handler
+-- Compiling architecture Behavioral of load_handler
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/FetchLogic/fetchLogic.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/FetchLogic/fetchLogic.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity fetchLogic
+-- Compiling architecture mixed of fetchLogic
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/notgn.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/notgn.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity notgn
+-- Compiling architecture structural of notgn
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/mux2t1_N.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/mux2t1_N.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity mux2t1_N
+-- Compiling architecture structural of mux2t1_N
+
+} {} {}} /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Extender/MIPS_Ext.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Extender/MIPS_Ext.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity MIPS_Ext
+-- Compiling architecture Behavioral of MIPS_Ext
+
+} {} {}}

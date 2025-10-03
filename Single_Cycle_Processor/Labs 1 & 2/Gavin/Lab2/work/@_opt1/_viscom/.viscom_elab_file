@@ -1,0 +1,1 @@
+/usr/local/mentor/questasim/linux_x86_64/VisualizerRls/bin/viscom -nolock -quiet -jmem_size 7422240 work.mips_reg_file -quiet -auto_acc_if_foreign -work work -allow_unnamed -o _opt1 -id 1-7486e22835a6-67b8ac3b-9c37c-29c9 +__design_bin_path+/home/eriza/CPRE381/Lab2

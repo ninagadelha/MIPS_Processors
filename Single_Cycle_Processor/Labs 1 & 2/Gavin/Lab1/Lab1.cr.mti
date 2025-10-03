@@ -1,0 +1,187 @@
+/home/eriza/CPRE381/Lab1/Mux/tb_mux2t1_N.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/Mux/tb_mux2t1_N.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_textio
+-- Compiling entity tb_mux2t1_N
+-- Compiling architecture mixed of tb_mux2t1_N
+
+} {} {}} /home/eriza/CPRE381/Lab1/TPU_MV_Element.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/TPU_MV_Element.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity TPU_MV_Element
+-- Compiling architecture structure of TPU_MV_Element
+
+} {} {}} /home/eriza/CPRE381/Lab1/Mux/mux2t1_D.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/Mux/mux2t1_D.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity mux2t1_D
+-- Compiling architecture dataflow of mux2t1_D
+
+} {} {}} /home/eriza/CPRE381/Lab1/AddSub/tb_AddSub_N.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/AddSub/tb_AddSub_N.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_textio
+-- Compiling entity tb_AddSub_N
+-- Compiling architecture mixed of tb_AddSub_N
+
+} {} {}} /home/eriza/CPRE381/Lab1/Adder/FullAdder.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/Adder/FullAdder.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity FullAdder
+-- Compiling architecture structural of FullAdder
+
+} {} {}} /home/eriza/CPRE381/Lab1/Mux/tb_mux2t1_D.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/Mux/tb_mux2t1_D.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_textio
+-- Compiling entity tb_mux2t1_D
+-- Compiling architecture mixed of tb_mux2t1_D
+
+} {} {}} /home/eriza/CPRE381/Lab1/org2.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/org2.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity org2
+-- Compiling architecture dataflow of org2
+
+} {} {}} /home/eriza/CPRE381/Lab1/xorg2.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/xorg2.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity xorg2
+-- Compiling architecture dataflow of xorg2
+
+} {} {}} /home/eriza/CPRE381/Lab1/Mux/mux2t1.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/Mux/mux2t1.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity mux2t1
+-- Compiling architecture structural of mux2t1
+
+} {} {}} /home/eriza/CPRE381/Lab1/Adder/tb_FullAdder_N.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/Adder/tb_FullAdder_N.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_textio
+-- Compiling entity tb_FullAdder_N
+-- Compiling architecture mixed of tb_FullAdder_N
+
+} {} {}} /home/eriza/CPRE381/Lab1/andg2.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/andg2.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity andg2
+-- Compiling architecture dataflow of andg2
+
+} {} {}} /home/eriza/CPRE381/Lab1/invg.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/invg.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity invg
+-- Compiling architecture dataflow of invg
+
+} {} {}} /home/eriza/CPRE381/Lab1/mux2t1_N.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/mux2t1_N.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity mux2t1_N
+-- Compiling architecture structural of mux2t1_N
+
+} {} {}} /home/eriza/CPRE381/Lab1/OnesComp/tb_notgn.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/OnesComp/tb_notgn.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_textio
+-- Compiling entity tb_notgn
+-- Compiling architecture mixed of tb_notgn
+
+} {} {}} /home/eriza/CPRE381/Lab1/Reg.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/Reg.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity Reg
+-- Compiling architecture behavior of Reg
+
+} {} {}} /home/eriza/CPRE381/Lab1/RegLd.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/RegLd.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity RegLd
+-- Compiling architecture behavior of RegLd
+
+} {} {}} /home/eriza/CPRE381/Lab1/Adder/FullAdder_N.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/Adder/FullAdder_N.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity FullAdder_N
+-- Compiling architecture structural of FullAdder_N
+
+} {} {}} /home/eriza/CPRE381/Lab1/Mux/tb_mux2t1.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/Mux/tb_mux2t1.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_textio
+-- Compiling entity tb_mux2t1
+-- Compiling architecture mixed of tb_mux2t1
+
+} {} {}} /home/eriza/CPRE381/Lab1/Multiplier.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/Multiplier.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity Multiplier
+-- Compiling architecture behavior of Multiplier
+
+} {} {}} /home/eriza/CPRE381/Lab1/Adder.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/Adder.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity Adder
+-- Compiling architecture behavior of Adder
+
+} {} {}} /home/eriza/CPRE381/Lab1/OnesComp/notgn.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/OnesComp/notgn.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity notgn
+-- Compiling architecture structural of notgn
+
+} {} {}} /home/eriza/CPRE381/Lab1/tb_TPU_MV_Element.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab1/tb_TPU_MV_Element.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package std_logic_textio
+-- Compiling entity tb_TPU_MV_Element
+-- Compiling architecture mixed of tb_TPU_MV_Element
+
+} {} {}}

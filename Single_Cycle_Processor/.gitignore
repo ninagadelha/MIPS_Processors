@@ -1,0 +1,9 @@
+transcript
+proj1.pdf
+.~lock.controlSignals.ods#
+cpre381-toolflow/output/**/*
+cpre381-toolflow/containers/**/*
+cpre381-toolflow/internal/**/*
+cpre381-toolflow/381_tf.sh
+cpre381-toolflow/cpre381-toolflow.pdf
+cpre381-toolflow/proj/work

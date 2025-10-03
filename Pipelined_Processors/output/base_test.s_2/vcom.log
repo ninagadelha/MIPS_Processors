@@ -1,0 +1,108 @@
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+Start time: 17:29:10 on May 08,2025
+vcom -2008 -work internal/ModelSimContainer/work proj/src/MIPS_types.vhd internal/testpy/tb.vhd proj/src/MIPS_types.vhd proj/src/FetchLogic/tb_fetchLogic.vhd proj/src/FetchLogic/fetchLogic.vhd proj/src/ControlLogic/controlLogic.vhd proj/src/ControlLogic/tb_controlLogic.vhd proj/src/Memory/Mem_Data.vhd proj/src/Memory/Mem_Inst.vhd proj/src/LowLevel/org2.vhd proj/src/LowLevel/mux2t1.vhd proj/src/LowLevel/mux2to1_N.vhd proj/src/LowLevel/xorg2.vhd proj/src/LowLevel/notgn.vhd proj/src/LowLevel/andg2.vhd proj/src/LowLevel/mux2t1_N.vhd proj/src/LowLevel/invg.vhd proj/src/ALU/load_handler.vhd proj/src/ALU/tb_MIPS_ALU.vhd proj/src/ALU/MIPS_ALU.vhd proj/src/ALU/ALU_Logic.vhd proj/src/ALU/tb_ALU_Logic.vhd proj/src/ALU/FullAdder_N.vhd proj/src/ALU/AddSub_N.vhd proj/src/ALU/ALU_with_Immediate.vhd proj/src/ALU/tb_load_handler.vhd proj/src/ALU/FullAdder.vhd proj/src/ProgramCounter/PC.vhd proj/src/ProgramCounter/tb_PC.vhd proj/src/RegisterFile/dffg.vhd proj/src/RegisterFile/decoder_5to32.vhd proj/src/RegisterFile/Nbit_Register.vhd proj/src/RegisterFile/MIPS_RegFile.vhd proj/src/RegisterFile/mux_32to1.vhd proj/src/Extender/MIPS_Ext.vhd proj/src/Hardware-Scheduled Components/tb_flushAndStall.vhd proj/src/Hardware-Scheduled Components/tb_AllHazardLogic.vhd proj/src/Hardware-Scheduled Components/AllHazardLogic.vhd proj/src/BarrelShifter/tb_barrel_shifter.vhd proj/src/BarrelShifter/barrel_shifter.vhd proj/src/Software-Scheduled Pipeline/Software_MIPS_processor.vhd proj/src/Hardware-Scheduled Pipeline/equal_nbit.vhd proj/src/Hardware-Scheduled Pipeline/MIPS_processor.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling package MIPS_types
+-- Compiling package body MIPS_types
+-- Loading package MIPS_types
+-- Loading package std_logic_textio
+-- Loading package ENV
+-- Compiling entity tb
+-- Compiling architecture mixed of tb
+** Warning: proj/src/MIPS_types.vhd(15): (vcom-1615) Existing package 'MIPS_types' at line 15 will be overwritten.
+-- Compiling package MIPS_types
+** Warning: proj/src/MIPS_types.vhd(30): (vcom-1615) Existing package body 'MIPS_types(body)' at line 30 will be overwritten.
+-- Compiling package body MIPS_types
+-- Loading package MIPS_types
+-- Loading package NUMERIC_STD
+-- Compiling entity tb_fetchLogic
+-- Compiling architecture mixed of tb_fetchLogic
+-- Compiling entity fetchLogic
+-- Compiling architecture mixed of fetchLogic
+-- Compiling entity controlLogic
+-- Compiling architecture mixed of controlLogic
+-- Compiling entity tb_controlLogic
+-- Compiling architecture mixed of tb_controlLogic
+-- Compiling entity Mem_Data
+-- Compiling architecture rtl of Mem_Data
+-- Compiling entity Mem_Inst
+-- Compiling architecture rtl of Mem_Inst
+-- Compiling entity org2
+-- Compiling architecture dataflow of org2
+-- Compiling entity mux2t1
+-- Compiling architecture structural of mux2t1
+-- Compiling entity mux2to1_N
+-- Compiling architecture structural of mux2to1_N
+-- Compiling entity xorg2
+-- Compiling architecture dataflow of xorg2
+-- Compiling entity notgn
+-- Compiling architecture structural of notgn
+-- Compiling entity andg2
+-- Compiling architecture dataflow of andg2
+-- Compiling entity mux2t1_N
+-- Compiling architecture structural of mux2t1_N
+-- Compiling entity invg
+-- Compiling architecture dataflow of invg
+-- Compiling entity load_handler
+-- Compiling architecture Behavioral of load_handler
+** Warning: proj/src/ALU/load_handler.vhd(64): (vcom-1514) Range choice direction (downto) does not determine aggregate index range direction (to).
+** Warning: proj/src/ALU/load_handler.vhd(67): (vcom-1514) Range choice direction (downto) does not determine aggregate index range direction (to).
+** Warning: proj/src/ALU/load_handler.vhd(73): (vcom-1514) Range choice direction (downto) does not determine aggregate index range direction (to).
+** Warning: proj/src/ALU/load_handler.vhd(76): (vcom-1514) Range choice direction (downto) does not determine aggregate index range direction (to).
+-- Compiling entity tb_MIPS_ALU
+-- Compiling architecture behavior of tb_MIPS_ALU
+-- Compiling entity MIPS_ALU
+-- Compiling architecture structural of MIPS_ALU
+-- Compiling entity ALU_Logic
+-- Compiling architecture Behavioral of ALU_Logic
+-- Compiling entity tb_ALU_Logic
+-- Compiling architecture behavior of tb_ALU_Logic
+-- Compiling entity FullAdder_N
+-- Compiling architecture structural of FullAdder_N
+-- Compiling entity AddSub_N
+-- Compiling architecture structural of AddSub_N
+-- Compiling entity ALU_with_Immediate
+-- Compiling architecture structural of ALU_with_Immediate
+-- Compiling entity tb_load_handler
+-- Compiling architecture behavior of tb_load_handler
+-- Compiling entity FullAdder
+-- Compiling architecture structural of FullAdder
+-- Compiling entity PC
+-- Compiling architecture mixed of PC
+-- Compiling entity tb_PC
+-- Compiling architecture mixed of tb_PC
+-- Compiling entity dffg
+-- Compiling architecture mixed of dffg
+-- Compiling entity decoder_5to32
+-- Compiling architecture dataflow of decoder_5to32
+-- Compiling entity Nbit_Register
+-- Compiling architecture structural of Nbit_Register
+-- Compiling entity MIPS_RegFile
+-- Compiling architecture structural of MIPS_RegFile
+-- Compiling entity mux_32to1
+-- Compiling architecture dataflow of mux_32to1
+-- Compiling entity MIPS_Ext
+-- Compiling architecture Behavioral of MIPS_Ext
+** Warning: proj/src/Extender/MIPS_Ext.vhd(36): (vcom-1514) Range choice direction (downto) does not determine aggregate index range direction (to).
+** Warning: proj/src/Extender/MIPS_Ext.vhd(39): (vcom-1514) Range choice direction (downto) does not determine aggregate index range direction (to).
+-- Compiling entity tb_flushAndStall
+-- Compiling architecture tb of tb_flushAndStall
+-- Compiling entity tb_AllHazardLogic
+-- Compiling architecture mixed of tb_AllHazardLogic
+-- Compiling entity AllHazardLogic
+-- Compiling architecture mixed of AllHazardLogic
+-- Compiling entity tb_barrel_shifter
+-- Compiling architecture behavior of tb_barrel_shifter
+-- Compiling entity barrel_shifter
+-- Compiling architecture structural of barrel_shifter
+-- Loading package MIPS_types
+-- Compiling entity Software_MIPS_processor
+-- Compiling architecture structure of Software_MIPS_processor
+-- Compiling entity equal_nbit
+-- Compiling architecture Structural of equal_nbit
+-- Compiling entity MIPS_processor
+-- Compiling architecture structure of MIPS_processor
+End time: 17:29:11 on May 08,2025, Elapsed time: 0:00:01
+Errors: 0, Warnings: 8

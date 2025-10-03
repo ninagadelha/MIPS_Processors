@@ -1,0 +1,1 @@
+/usr/local/mentor/questasim/linux_x86_64/VisualizerRls/bin/viscom -nolock -quiet -jmem_size 15679776 work.tb_controllogic -quiet -auto_acc_if_foreign -work work +acc -allow_unnamed -o _opt2 -id 1-7486e228a247-67effaf5-cc11-c5ab +__design_bin_path+/home/ngadelha/CPRE_3810/proj_p1/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src +__betafsm

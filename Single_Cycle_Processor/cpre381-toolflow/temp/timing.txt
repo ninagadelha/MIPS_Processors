@@ -1,0 +1,125 @@
+
+#
+# CprE 381 toolflow Timing dump
+#
+
+FMax: 31.37mhz Clk Constraint: 20.00ns Slack: -11.88ns
+
+The path is given below
+
+ ===================================================================
+ From Node    : Mem_Inst:Imem|altsyncram:ram_rtl_0|altsyncram_ilc1:auto_generated|ram_block1a1~portb_address_reg0
+ To Node      : MIPS_RegFile:reg_file|Nbit_Register:\GEN_REGS:30:REG|dffg:\gen_reg:26:flipflop|s_Q
+ Launch Clock : iCLK
+ Latch Clock  : iCLK
+ Data Arrival Path:
+ Total (ns)  Incr (ns)     Type  Element
+ ==========  ========= ==  ====  ===================================
+      0.000      0.000           launch edge time
+      3.372      3.372  R        clock network delay
+      3.635      0.263     uTco  Mem_Inst:Imem|altsyncram:ram_rtl_0|altsyncram_ilc1:auto_generated|ram_block1a1~portb_address_reg0
+      6.525      2.890 FR  CELL  Imem|ram_rtl_0|auto_generated|ram_block1a1|portbdataout[6]
+      7.633      1.108 RR    IC  Imem|ram~61|datad
+      7.788      0.155 RR  CELL  Imem|ram~61|combout
+      8.933      1.145 RR    IC  reg_file|MUX_RT|Mux0~3|datad
+      9.072      0.139 RF  CELL  reg_file|MUX_RT|Mux0~3|combout
+     10.300      1.228 FF    IC  reg_file|MUX_RT|Mux30~21|dataa
+     10.729      0.429 FR  CELL  reg_file|MUX_RT|Mux30~21|combout
+     10.933      0.204 RR    IC  reg_file|MUX_RT|Mux30~22|datad
+     11.088      0.155 RR  CELL  reg_file|MUX_RT|Mux30~22|combout
+     12.027      0.939 RR    IC  reg_file|MUX_RT|Mux30~23|datac
+     12.314      0.287 RR  CELL  reg_file|MUX_RT|Mux30~23|combout
+     13.329      1.015 RR    IC  reg_file|MUX_RT|Mux30~26|datad
+     13.484      0.155 RR  CELL  reg_file|MUX_RT|Mux30~26|combout
+     13.708      0.224 RR    IC  alu|ALU_with_Imm|B_MUX|\G_NBit_MUX:1:MUXI|or0|o_F~0|datac
+     13.995      0.287 RR  CELL  alu|ALU_with_Imm|B_MUX|\G_NBit_MUX:1:MUXI|or0|o_F~0|combout
+     14.947      0.952 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:1:ADDI|or0|o_F~0|datac
+     15.234      0.287 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:1:ADDI|or0|o_F~0|combout
+     15.462      0.228 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:2:ADDI|or0|o_F~0|datad
+     15.617      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:2:ADDI|or0|o_F~0|combout
+     15.843      0.226 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:3:ADDI|or0|o_F~0|datad
+     15.998      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:3:ADDI|or0|o_F~0|combout
+     16.226      0.228 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:4:ADDI|or0|o_F~0|datad
+     16.381      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:4:ADDI|or0|o_F~0|combout
+     16.633      0.252 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:5:ADDI|or0|o_F~0|datad
+     16.788      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:5:ADDI|or0|o_F~0|combout
+     17.000      0.212 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:6:ADDI|or0|o_F~0|datad
+     17.155      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:6:ADDI|or0|o_F~0|combout
+     17.391      0.236 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:7:ADDI|or0|o_F~0|datad
+     17.546      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:7:ADDI|or0|o_F~0|combout
+     17.785      0.239 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:8:ADDI|or0|o_F~0|datad
+     17.940      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:8:ADDI|or0|o_F~0|combout
+     18.165      0.225 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:9:ADDI|or0|o_F~0|datac
+     18.452      0.287 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:9:ADDI|or0|o_F~0|combout
+     18.680      0.228 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:10:ADDI|or0|o_F~0|datad
+     18.835      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:10:ADDI|or0|o_F~0|combout
+     19.760      0.925 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:11:ADDI|or0|o_F~0|datad
+     19.915      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:11:ADDI|or0|o_F~0|combout
+     20.141      0.226 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:12:ADDI|or0|o_F~0|datac
+     20.428      0.287 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:12:ADDI|or0|o_F~0|combout
+     20.652      0.224 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:13:ADDI|or0|o_F~0|datac
+     20.939      0.287 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:13:ADDI|or0|o_F~0|combout
+     21.166      0.227 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:14:ADDI|or0|o_F~0|datad
+     21.321      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:14:ADDI|or0|o_F~0|combout
+     21.548      0.227 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:15:ADDI|or0|o_F~0|datad
+     21.703      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:15:ADDI|or0|o_F~0|combout
+     21.929      0.226 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:16:ADDI|or0|o_F~0|datad
+     22.084      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:16:ADDI|or0|o_F~0|combout
+     22.312      0.228 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:17:ADDI|or0|o_F~0|datac
+     22.599      0.287 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:17:ADDI|or0|o_F~0|combout
+     22.826      0.227 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:18:ADDI|or0|o_F~0|datad
+     22.981      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:18:ADDI|or0|o_F~0|combout
+     23.206      0.225 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:19:ADDI|or0|o_F~0|datac
+     23.493      0.287 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:19:ADDI|or0|o_F~0|combout
+     23.716      0.223 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:20:ADDI|or0|o_F~0|datac
+     24.003      0.287 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:20:ADDI|or0|o_F~0|combout
+     24.231      0.228 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:21:ADDI|or0|o_F~0|datad
+     24.386      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:21:ADDI|or0|o_F~0|combout
+     24.614      0.228 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:22:ADDI|or0|o_F~0|datad
+     24.769      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:22:ADDI|or0|o_F~0|combout
+     24.995      0.226 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:23:ADDI|or0|o_F~0|datad
+     25.150      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:23:ADDI|or0|o_F~0|combout
+     25.377      0.227 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:24:ADDI|or0|o_F~0|datad
+     25.532      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:24:ADDI|or0|o_F~0|combout
+     25.783      0.251 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:25:ADDI|or0|o_F~0|datad
+     25.938      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:25:ADDI|or0|o_F~0|combout
+     26.165      0.227 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:26:ADDI|or0|o_F~0|datad
+     26.320      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:26:ADDI|or0|o_F~0|combout
+     26.704      0.384 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:27:ADDI|or0|o_F~0|datad
+     26.859      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:27:ADDI|or0|o_F~0|combout
+     27.086      0.227 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:28:ADDI|or0|o_F~0|datad
+     27.241      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:28:ADDI|or0|o_F~0|combout
+     27.484      0.243 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:29:ADDI|or0|o_F~0|datad
+     27.639      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:29:ADDI|or0|o_F~0|combout
+     27.844      0.205 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:30:ADDI|or0|o_F~0|datad
+     27.999      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:30:ADDI|or0|o_F~0|combout
+     29.231      1.232 RR    IC  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:31:ADDI|or0|o_F~0|datad
+     29.386      0.155 RR  CELL  alu|ALU_with_Imm|ALU_CORE|FA_N|\G_NBit_ADD:31:ADDI|or0|o_F~0|combout
+     29.598      0.212 RR    IC  alu|mux_stage3|\G_NBit_MUX:0:MUXI|or0|o_F~2|datad
+     29.737      0.139 RF  CELL  alu|mux_stage3|\G_NBit_MUX:0:MUXI|or0|o_F~2|combout
+     29.963      0.226 FF    IC  alu|mux_stage3|\G_NBit_MUX:0:MUXI|or0|o_F~3|datad
+     30.113      0.150 FR  CELL  alu|mux_stage3|\G_NBit_MUX:0:MUXI|or0|o_F~3|combout
+     30.325      0.212 RR    IC  load_handler_inst|o_Data~0|datad
+     30.464      0.139 RF  CELL  load_handler_inst|o_Data~0|combout
+     30.740      0.276 FF    IC  load_handler_inst|o_Data~1|dataa
+     31.140      0.400 FF  CELL  load_handler_inst|o_Data~1|combout
+     31.414      0.274 FF    IC  mux_memData|\G_NBit_MUX:31:MUXI|or0|o_F~0|datad
+     31.539      0.125 FF  CELL  mux_memData|\G_NBit_MUX:31:MUXI|or0|o_F~0|combout
+     32.799      1.260 FF    IC  mux_memData|\G_NBit_MUX:26:MUXI|or0|o_F~1|datac
+     33.080      0.281 FF  CELL  mux_memData|\G_NBit_MUX:26:MUXI|or0|o_F~1|combout
+     35.004      1.924 FF    IC  reg_file|\GEN_REGS:30:REG|\gen_reg:26:flipflop|s_Q~feeder|datad
+     35.129      0.125 FF  CELL  reg_file|\GEN_REGS:30:REG|\gen_reg:26:flipflop|s_Q~feeder|combout
+     35.129      0.000 FF    IC  reg_file|\GEN_REGS:30:REG|\gen_reg:26:flipflop|s_Q|d
+     35.233      0.104 FF  CELL  MIPS_RegFile:reg_file|Nbit_Register:\GEN_REGS:30:REG|dffg:\gen_reg:26:flipflop|s_Q
+ Data Required Path:
+ Total (ns)  Incr (ns)     Type  Element
+ ==========  ========= ==  ====  ===================================
+     20.000     20.000           latch edge time
+     23.323      3.323  R        clock network delay
+     23.355      0.032           clock pessimism removed
+     23.335     -0.020           clock uncertainty
+     23.353      0.018     uTsu  MIPS_RegFile:reg_file|Nbit_Register:\GEN_REGS:30:REG|dffg:\gen_reg:26:flipflop|s_Q
+ Data Arrival Time  :    35.233
+ Data Required Time :    23.353
+ Slack              :   -11.880 (VIOLATED)
+ ===================================================================

@@ -1,0 +1,81 @@
+Warning in /home/ngadelha/CPRE_3810/proj_p1/i-hate-cpre-381-part-1/cpre381-toolflow/proj/mips/Proj1_base_test.s line 4 column 16: "0x80" is out-of-range for a signed value and possibly truncated
+
+[inst #1] lui $8,4660
+Register Write to Reg: 0x08 Val: 0x12340000
+[inst #2] ori $8,$8,22136
+Register Write to Reg: 0x08 Val: 0x12345678
+[inst #3] addi $9,$0,5
+Register Write to Reg: 0x09 Val: 0x00000005
+[inst #4] addiu $10,$0,-3
+Register Write to Reg: 0x0A Val: 0xFFFFFFFD
+[inst #5] addu $11,$9,$10
+Register Write to Reg: 0x0B Val: 0x00000002
+[inst #6] subu $12,$9,$10
+Register Write to Reg: 0x0C Val: 0x00000008
+[inst #7] and $13,$9,$10
+Register Write to Reg: 0x0D Val: 0x00000005
+[inst #8] andi $14,$9,15
+Register Write to Reg: 0x0E Val: 0x00000005
+[inst #9] or $16,$9,$10
+Register Write to Reg: 0x10 Val: 0xFFFFFFFD
+[inst #10] ori $17,$9,10
+Register Write to Reg: 0x11 Val: 0x0000000F
+[inst #11] xor $18,$9,$10
+Register Write to Reg: 0x12 Val: 0xFFFFFFF8
+[inst #12] xori $19,$9,15
+Register Write to Reg: 0x13 Val: 0x0000000A
+[inst #13] nor $20,$9,$10
+Register Write to Reg: 0x14 Val: 0x00000002
+[inst #14] sll $21,$9,2
+Register Write to Reg: 0x15 Val: 0x00000014
+[inst #15] srl $22,$9,1
+Register Write to Reg: 0x16 Val: 0x00000002
+[inst #16] sra $23,$10,1
+Register Write to Reg: 0x17 Val: 0xFFFFFFFE
+[inst #17] sllv $24,$9,$14
+Register Write to Reg: 0x18 Val: 0x000000A0
+[inst #18] srlv $25,$9,$20
+Register Write to Reg: 0x19 Val: 0x00000001
+[inst #19] srav $8,$18,$25
+Register Write to Reg: 0x08 Val: 0xFFFFFFFC
+[inst #20] lui $1,4097
+Register Write to Reg: 0x01 Val: 0x10010000
+[inst #21] lw $4,0($1)
+Register Write to Reg: 0x04 Val: 0x12345678
+[inst #22] lui $1,4097
+Register Write to Reg: 0x01 Val: 0x10010000
+[inst #23] sw $4,0($1)
+Memory Write to Addr: 0x10010000 Val: 0x12345678
+[inst #24] lui $1,4097
+Register Write to Reg: 0x01 Val: 0x10010000
+[inst #25] lb $5,0($1)
+Register Write to Reg: 0x05 Val: 0x00000078
+[inst #26] lui $1,4097
+Register Write to Reg: 0x01 Val: 0x10010000
+[inst #27] lbu $6,6($1)
+Register Write to Reg: 0x06 Val: 0x00000080
+[inst #28] lui $1,4097
+Register Write to Reg: 0x01 Val: 0x10010000
+[inst #29] lh $7,0($1)
+Register Write to Reg: 0x07 Val: 0x00005678
+[inst #30] lui $1,4097
+Register Write to Reg: 0x01 Val: 0x10010000
+[inst #31] lhu $25,4($1)
+Register Write to Reg: 0x19 Val: 0x00000020
+[inst #32] slt $24,$9,$10
+Register Write to Reg: 0x18 Val: 0x00000000
+[inst #33] slti $15,$9,10
+Register Write to Reg: 0x0F Val: 0x00000001
+[inst #34] bne $24,$15,0
+[inst #35] jal 4194448
+Register Write to Reg: 0x1F Val: 0x0040008C
+[inst #36] lui $1,4097
+Register Write to Reg: 0x01 Val: 0x10010000
+[inst #37] sw $15,12($1)
+Memory Write to Addr: 0x1001000C Val: 0x00000001
+[inst #38] beq $13,$14,0
+[inst #39] j 4194464
+[inst #40] jr $31
+[inst #41] j 4194468
+[inst #42] halt 
+

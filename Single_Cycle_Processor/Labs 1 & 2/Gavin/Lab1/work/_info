@@ -1,0 +1,1072 @@
+m255
+K4
+z2
+Z0 !s12c _opt1
+Z1 !s99 nomlopt
+Z2 !s12c _opt2
+R1
+R2
+R1
+R2
+R1
+Z3 !s12c _opt
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R0
+R1
+R3
+R1
+!s11e vcom 2024.2 2024.05, May 20 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z4 d/home/eriza/CPRE381/Lab1
+T_opt
+!s110 1738886937
+Vig^NZ<63]K77J?2idzIY82
+04 8 5 work tb_notgn mixed 1
+=1-7486e2289a48-67a54f18-dc04b-8e29
+R1
+Z5 !s12f OEM100
+Z6 !s12b OEM100
+Z7 !s124 OEM100
+Z8 !s135 nogc
+Z9 o-quiet -auto_acc_if_foreign -work work +acc
+Z10 tCvgOpt 0
+n@_opt
+Z11 OL;O;2024.2;79
+R4
+T_opt1
+!s110 1738894993
+Vz]i`ND>5`@gi3ZL:j^>?o0
+04 11 5 work tb_addsub_n mixed 1
+=1-7486e2289a48-67a56e91-39f51-e767
+R1
+R5
+R6
+R7
+R8
+R9
+R10
+n@_opt1
+R11
+T_opt2
+!s110 1738891875
+V?_86<Yd]4`oQJW:b?:L_E0
+04 14 5 work tb_fulladder_n mixed 1
+=1-7486e2289a48-67a56262-e2a9c-c185
+R1
+R5
+R6
+R7
+R8
+R9
+R10
+n@_opt2
+R11
+R4
+Eadder
+Z12 w1737085900
+Z13 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z14 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z15 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 384
+R4
+Z16 8/home/eriza/CPRE381/Lab1/Adder.vhd
+Z17 F/home/eriza/CPRE381/Lab1/Adder.vhd
+l0
+Z18 L26 1
+V;^zDod95IRRS0<WYnaMee2
+!s100 D7GUTT<S>Ij<;bm;`5=Z12
+Z19 OL;C;2024.2;79
+32
+Z20 !s110 1738894928
+!i10b 1
+Z21 !s108 1738894928.000000
+Z22 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/Adder.vhd|
+Z23 !s107 /home/eriza/CPRE381/Lab1/Adder.vhd|
+!i113 0
+Z24 o-work work -2002 -explicit
+Z25 tExplicit 1 CvgOpt 0
+Abehavior
+R13
+R14
+R15
+DEx4 work 5 adder 0 22 ;^zDod95IRRS0<WYnaMee2
+!i122 384
+l40
+L39 11
+VCCd54NYS[n1[MS3BeOTR?1
+!s100 z]F]Ulo_Tema=Q<>RNE;Q0
+R19
+32
+R20
+!i10b 1
+R21
+R22
+R23
+!i113 0
+R24
+R25
+Astructural
+R14
+R15
+DEx4 work 5 adder 0 22 Z>_JRaECnmVLKMBi=gKj?1
+!i122 301
+l60
+L29 70
+VXMk8]b[TS:cAn=^]6ghCD1
+!s100 2mRZ4KcBU:7cGe`UQ[6A32
+R19
+32
+!s110 1738889455
+!i10b 1
+!s108 1738889455.000000
+!s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/Adder/adder.vhd|
+!s107 /home/eriza/CPRE381/Lab1/Adder/adder.vhd|
+!i113 0
+R24
+R25
+F/home/eriza/CPRE381/Lab1/Adder/adder.vhd
+w1738889441
+8/home/eriza/CPRE381/Lab1/Adder/adder.vhd
+Eaddsub_n
+Z26 w1738894977
+R14
+R15
+!i122 407
+R4
+Z27 8/home/eriza/CPRE381/Lab1/AddSub/AddSub_N.vhd
+Z28 F/home/eriza/CPRE381/Lab1/AddSub/AddSub_N.vhd
+l0
+Z29 L21 1
+V5CjKQY11hMm65HgB>=JgX0
+!s100 BZS=P_T:4hlOdDd]0_zMQ1
+R19
+32
+Z30 !s110 1738894982
+!i10b 1
+Z31 !s108 1738894982.000000
+Z32 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/AddSub/AddSub_N.vhd|
+Z33 !s107 /home/eriza/CPRE381/Lab1/AddSub/AddSub_N.vhd|
+!i113 0
+R24
+R25
+Astructural
+R14
+R15
+DEx4 work 8 addsub_n 0 22 5CjKQY11hMm65HgB>=JgX0
+!i122 407
+l56
+L31 52
+Vizm[XcFa>Wf8KJ@H0ToFJ2
+!s100 <2bR_zcZQYbJYi=S8Fc[_0
+R19
+32
+R30
+!i10b 1
+R31
+R32
+R33
+!i113 0
+R24
+R25
+Eandg2
+Z34 w1737080929
+R14
+R15
+!i122 385
+R4
+Z35 8/home/eriza/CPRE381/Lab1/andg2.vhd
+Z36 F/home/eriza/CPRE381/Lab1/andg2.vhd
+l0
+Z37 L23 1
+VlRF1X2AR494<^2b5EczMG2
+!s100 YT?bGzEmcFo:DlnoC^B4_0
+R19
+32
+R20
+!i10b 1
+R21
+Z38 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/andg2.vhd|
+Z39 !s107 /home/eriza/CPRE381/Lab1/andg2.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R14
+R15
+DEx4 work 5 andg2 0 22 lRF1X2AR494<^2b5EczMG2
+!i122 385
+l32
+Z40 L31 6
+V;W?oPbX<ObC2SkM60=NoE2
+!s100 I`@Z@UBObS]<7m8bPgKUS1
+R19
+32
+R20
+!i10b 1
+R21
+R38
+R39
+!i113 0
+R24
+R25
+Efulladder
+Z41 w1738889853
+R14
+R15
+!i122 402
+R4
+Z42 8/home/eriza/CPRE381/Lab1/Adder/FullAdder.vhd
+Z43 F/home/eriza/CPRE381/Lab1/Adder/FullAdder.vhd
+l0
+L20 1
+VMm7@Bhm?Tf[KXnDPEODBU3
+!s100 oCUE8I=3DEAcJR7o_9_>@1
+R19
+32
+R20
+!i10b 1
+R21
+Z44 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/Adder/FullAdder.vhd|
+Z45 !s107 /home/eriza/CPRE381/Lab1/Adder/FullAdder.vhd|
+!i113 0
+R24
+R25
+Astructural
+R14
+R15
+DEx4 work 9 fulladder 0 22 Mm7@Bhm?Tf[KXnDPEODBU3
+!i122 402
+l53
+L29 63
+VSL87]3QoHiCf46eX^DE^g2
+!s100 ITEaIF09]Mdh:dmCz:^KM2
+R19
+32
+R20
+!i10b 1
+R21
+R44
+R45
+!i113 0
+R24
+R25
+Efulladder_n
+Z46 w1738890904
+R14
+R15
+!i122 403
+R4
+Z47 8/home/eriza/CPRE381/Lab1/Adder/FullAdder_N.vhd
+Z48 F/home/eriza/CPRE381/Lab1/Adder/FullAdder_N.vhd
+l0
+R29
+Vj6J^BB>9lBHD7A]ZL0l@02
+!s100 :56c<;n:YGYgCEd^9Q3Un3
+R19
+32
+Z49 !s110 1738894929
+!i10b 1
+R21
+Z50 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/Adder/FullAdder_N.vhd|
+Z51 !s107 /home/eriza/CPRE381/Lab1/Adder/FullAdder_N.vhd|
+!i113 0
+R24
+R25
+Astructural
+R14
+R15
+DEx4 work 11 fulladder_n 0 22 j6J^BB>9lBHD7A]ZL0l@02
+!i122 403
+l44
+L31 32
+V3BOGlg0DCD[R?Z[W<miVo0
+!s100 Q@89Z8a[`b008K>:1N2Va0
+R19
+32
+R49
+!i10b 1
+R21
+R50
+R51
+!i113 0
+R24
+R25
+Einvg
+Z52 w1737080926
+R14
+R15
+!i122 386
+R4
+Z53 8/home/eriza/CPRE381/Lab1/invg.vhd
+Z54 F/home/eriza/CPRE381/Lab1/invg.vhd
+l0
+R37
+Vi?8K<J8fz^65hSl<BCJfc2
+!s100 _XK?_^5z0Rm1<k12?;5R?2
+R19
+32
+R20
+!i10b 1
+R21
+Z55 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/invg.vhd|
+Z56 !s107 /home/eriza/CPRE381/Lab1/invg.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R14
+R15
+DEx4 work 4 invg 0 22 i?8K<J8fz^65hSl<BCJfc2
+!i122 386
+l31
+L30 6
+V59WL2G3_iU9D3YcIf[eGI1
+!s100 bk7I76o8e1LURdoZEQb8H0
+R19
+32
+R20
+!i10b 1
+R21
+R55
+R56
+!i113 0
+R24
+R25
+Emultiplier
+Z57 w1737740900
+R13
+R14
+R15
+!i122 387
+R4
+Z58 8/home/eriza/CPRE381/Lab1/Multiplier.vhd
+Z59 F/home/eriza/CPRE381/Lab1/Multiplier.vhd
+l0
+R18
+V^MG__KEXbSfhfZ`_^WBB91
+!s100 7X@Jko]<<Vj_GlPXZCnEf3
+R19
+32
+R20
+!i10b 1
+R21
+Z60 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/Multiplier.vhd|
+Z61 !s107 /home/eriza/CPRE381/Lab1/Multiplier.vhd|
+!i113 0
+R24
+R25
+Abehavior
+R13
+R14
+R15
+DEx4 work 10 multiplier 0 22 ^MG__KEXbSfhfZ`_^WBB91
+!i122 387
+l38
+L37 11
+VYl27ZS>V7R?hAL2QSaPiW2
+!s100 NZ_1jPD9^a_Gc254BDF0C1
+R19
+32
+R20
+!i10b 1
+R21
+R60
+R61
+!i113 0
+R24
+R25
+Emux2t1
+Z62 w1738880915
+R14
+R15
+!i122 395
+R4
+Z63 8/home/eriza/CPRE381/Lab1/Mux/mux2t1.vhd
+Z64 F/home/eriza/CPRE381/Lab1/Mux/mux2t1.vhd
+l0
+R29
+VgAd=d5GCmc1PHj=YA4h`73
+!s100 VOVP=182FgSng_IJE<;O^1
+R19
+32
+R20
+!i10b 1
+R21
+Z65 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/Mux/mux2t1.vhd|
+Z66 !s107 /home/eriza/CPRE381/Lab1/Mux/mux2t1.vhd|
+!i113 0
+R24
+R25
+Astructural
+R14
+R15
+DEx4 work 6 mux2t1 0 22 gAd=d5GCmc1PHj=YA4h`73
+!i122 395
+l59
+L29 61
+VN97aY2kY;EJX[:C=giVie2
+!s100 >gjgVNHZTh2:[N^gR[7X`3
+R19
+32
+R20
+!i10b 1
+R21
+R65
+R66
+!i113 0
+R24
+R25
+Emux2t1_d
+Z67 w1738884566
+R14
+R15
+!i122 397
+R4
+Z68 8/home/eriza/CPRE381/Lab1/Mux/mux2t1_D.vhd
+Z69 F/home/eriza/CPRE381/Lab1/Mux/mux2t1_D.vhd
+l0
+R29
+VV5mK98H:NnOd?TU8?MGbZ3
+!s100 0g0XQzSIXDa6`^UzVI_O?2
+R19
+32
+R20
+!i10b 1
+R21
+Z70 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/Mux/mux2t1_D.vhd|
+Z71 !s107 /home/eriza/CPRE381/Lab1/Mux/mux2t1_D.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R14
+R15
+DEx4 work 8 mux2t1_d 0 22 V5mK98H:NnOd?TU8?MGbZ3
+!i122 397
+l42
+L29 21
+VBEmc;K@MQ4dl9cE]_`6?Z1
+!s100 9<diNW;2[7Ga?:n0L2RK^1
+R19
+32
+R20
+!i10b 1
+R21
+R70
+R71
+!i113 0
+R24
+R25
+Emux2t1_n
+Z72 w1738894916
+R14
+R15
+!i122 388
+R4
+Z73 8/home/eriza/CPRE381/Lab1/mux2t1_N.vhd
+Z74 F/home/eriza/CPRE381/Lab1/mux2t1_N.vhd
+l0
+R29
+Vj4KY:hV0kO?@RQ]2:`P[U3
+!s100 BKZeKCAB2i6lge3>7TA3d3
+R19
+32
+R20
+!i10b 1
+R21
+Z75 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/mux2t1_N.vhd|
+Z76 !s107 /home/eriza/CPRE381/Lab1/mux2t1_N.vhd|
+!i113 0
+R24
+R25
+Astructural
+R14
+R15
+DEx4 work 8 mux2t1_n 0 22 j4KY:hV0kO?@RQ]2:`P[U3
+!i122 388
+l39
+L30 21
+Vm1NdN>M>eeiaAFIM^6c8A1
+!s100 W>5MMWO2LBg`K8[P>h>Ye1
+R19
+32
+R20
+!i10b 1
+R21
+R75
+R76
+!i113 0
+R24
+R25
+Enotgn
+Z77 w1738894885
+R14
+R15
+!i122 400
+R4
+Z78 8/home/eriza/CPRE381/Lab1/OnesComp/notgn.vhd
+Z79 F/home/eriza/CPRE381/Lab1/OnesComp/notgn.vhd
+l0
+R29
+Vc`GBo9f8DWMCQ03cj07S51
+!s100 U<L@[BUBnJ3RegMA>N3Uj1
+R19
+32
+R20
+!i10b 1
+R21
+Z80 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/OnesComp/notgn.vhd|
+Z81 !s107 /home/eriza/CPRE381/Lab1/OnesComp/notgn.vhd|
+!i113 0
+R24
+R25
+Astructural
+R14
+R15
+DEx4 work 5 notgn 0 22 c`GBo9f8DWMCQ03cj07S51
+!i122 400
+l34
+L27 16
+V2aeR=G[l:I2QD;?E3i1WY1
+!s100 CdH2?R?[2bB[G<iT[ShPa3
+R19
+32
+R20
+!i10b 1
+R21
+R80
+R81
+!i113 0
+R24
+R25
+Eorg2
+Z82 w1706115834
+R14
+R15
+!i122 389
+R4
+Z83 8/home/eriza/CPRE381/Lab1/org2.vhd
+Z84 F/home/eriza/CPRE381/Lab1/org2.vhd
+l0
+R37
+VB2]3[a<V5f9`9eUg6`KhC1
+!s100 bGQ1F9eW^Q17OoL9h4g7z2
+R19
+32
+R20
+!i10b 1
+R21
+Z85 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/org2.vhd|
+Z86 !s107 /home/eriza/CPRE381/Lab1/org2.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R14
+R15
+DEx4 work 4 org2 0 22 B2]3[a<V5f9`9eUg6`KhC1
+!i122 389
+l32
+R40
+VkAR2[YaYRaj6fWNP]W0nE3
+!s100 h5_AzR3TdRA0a_K=dQ>mI2
+R19
+32
+R20
+!i10b 1
+R21
+R85
+R86
+!i113 0
+R24
+R25
+Ereg
+Z87 w1737081307
+R14
+R15
+!i122 390
+R4
+Z88 8/home/eriza/CPRE381/Lab1/Reg.vhd
+Z89 F/home/eriza/CPRE381/Lab1/Reg.vhd
+l0
+R37
+Vd2TzFIXFPPONmdS2Co_TD2
+!s100 [YR2K8dfC;91mFlo`2lkO2
+R19
+32
+R20
+!i10b 1
+R21
+Z90 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/Reg.vhd|
+Z91 !s107 /home/eriza/CPRE381/Lab1/Reg.vhd|
+!i113 0
+R24
+R25
+Abehavior
+R14
+R15
+DEx4 work 3 reg 0 22 d2TzFIXFPPONmdS2Co_TD2
+!i122 390
+l34
+L33 11
+Ve_G:j77>A;aM9;05ZDCIU2
+!s100 nf[`4S9cGXRcE4GX;@:6^1
+R19
+32
+R20
+!i10b 1
+R21
+R90
+R91
+!i113 0
+R24
+R25
+Eregld
+Z92 w1737081343
+R14
+R15
+!i122 391
+R4
+Z93 8/home/eriza/CPRE381/Lab1/RegLd.vhd
+Z94 F/home/eriza/CPRE381/Lab1/RegLd.vhd
+l0
+R37
+V:@mbB_5_hOCMS;iV4_ll93
+!s100 ikPXW34H>Yig3olobSE7c2
+R19
+32
+R20
+!i10b 1
+R21
+Z95 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/RegLd.vhd|
+Z96 !s107 /home/eriza/CPRE381/Lab1/RegLd.vhd|
+!i113 0
+R24
+R25
+Abehavior
+R14
+R15
+DEx4 work 5 regld 0 22 :@mbB_5_hOCMS;iV4_ll93
+!i122 391
+l37
+L34 19
+VdUo1gH]Y5A_mil:l8Y4DP0
+!s100 IC8af?T7V5V4Kal8D0chZ1
+R19
+32
+R20
+!i10b 1
+R21
+R95
+R96
+!i113 0
+R24
+R25
+Etb_addsub_n
+Z97 w1738894859
+Z98 DPx4 ieee 16 std_logic_textio 0 22 8]8<fKiYoHe;_IDO3kmNH2
+R14
+R15
+!i122 406
+R4
+Z99 8/home/eriza/CPRE381/Lab1/AddSub/tb_AddSub_N.vhd
+Z100 F/home/eriza/CPRE381/Lab1/AddSub/tb_AddSub_N.vhd
+l0
+L19 1
+VB4lMK1OF=[^nGA2=C]jh03
+!s100 dlJKKk]hJ93_R5DdgRIO]0
+R19
+32
+R49
+!i10b 1
+Z101 !s108 1738894929.000000
+Z102 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/AddSub/tb_AddSub_N.vhd|
+Z103 !s107 /home/eriza/CPRE381/Lab1/AddSub/tb_AddSub_N.vhd|
+!i113 0
+R24
+R25
+Amixed
+R98
+R14
+R15
+DEx4 work 11 tb_addsub_n 0 22 B4lMK1OF=[^nGA2=C]jh03
+!i122 406
+l45
+L24 80
+VLR@YYc9<HNz5;C^R;FY9h0
+!s100 zDlN>c:^;k_oDOCaK0FK93
+R19
+32
+R49
+!i10b 1
+R101
+R102
+R103
+!i113 0
+R24
+R25
+Etb_fulladder_n
+Z104 w1738891862
+R98
+R14
+R15
+!i122 404
+R4
+Z105 8/home/eriza/CPRE381/Lab1/Adder/tb_FullAdder_N.vhd
+Z106 F/home/eriza/CPRE381/Lab1/Adder/tb_FullAdder_N.vhd
+l0
+R29
+VZ^>?_2f]^U?lU4XZ7^Veb2
+!s100 D^O:2AYEdVoV7TEZLD[^k2
+R19
+32
+R49
+!i10b 1
+R101
+Z107 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/Adder/tb_FullAdder_N.vhd|
+Z108 !s107 /home/eriza/CPRE381/Lab1/Adder/tb_FullAdder_N.vhd|
+!i113 0
+R24
+R25
+Amixed
+R98
+R14
+R15
+DEx4 work 14 tb_fulladder_n 0 22 Z^>?_2f]^U?lU4XZ7^Veb2
+!i122 404
+l51
+L26 70
+V@FK1>5P[j^V3Ab9C?oJAg2
+!s100 MDnS]bKI^1E?f0d<Ig;BR2
+R19
+32
+R49
+!i10b 1
+R101
+R107
+R108
+!i113 0
+R24
+R25
+Etb_mux2t1
+Z109 w1738883819
+R98
+R14
+R15
+!i122 396
+R4
+Z110 8/home/eriza/CPRE381/Lab1/Mux/tb_mux2t1.vhd
+Z111 F/home/eriza/CPRE381/Lab1/Mux/tb_mux2t1.vhd
+l0
+R29
+VV5Fhl>mn;JXk>>7HedD3g1
+!s100 glm^2UPI?>igfIJfdEzQe2
+R19
+32
+R20
+!i10b 1
+R21
+Z112 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/Mux/tb_mux2t1.vhd|
+Z113 !s107 /home/eriza/CPRE381/Lab1/Mux/tb_mux2t1.vhd|
+!i113 0
+R24
+R25
+Amixed
+R98
+R14
+R15
+DEx4 work 9 tb_mux2t1 0 22 V5Fhl>mn;JXk>>7HedD3g1
+!i122 396
+l48
+Z114 L25 73
+VbP]f]0XCOHA>Ua5S]AXGD1
+!s100 T>_km[3MER]80=MR9MVBT2
+R19
+32
+R20
+!i10b 1
+R21
+R112
+R113
+!i113 0
+R24
+R25
+Etb_mux2t1_d
+Z115 w1738884473
+R98
+R14
+R15
+!i122 398
+R4
+Z116 8/home/eriza/CPRE381/Lab1/Mux/tb_mux2t1_D.vhd
+Z117 F/home/eriza/CPRE381/Lab1/Mux/tb_mux2t1_D.vhd
+l0
+R29
+VdJS;55z@aY4a[Q[aQ[I=31
+!s100 hoeGHO>`WB1bWGH;k19I[3
+R19
+32
+R20
+!i10b 1
+R21
+Z118 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/Mux/tb_mux2t1_D.vhd|
+Z119 !s107 /home/eriza/CPRE381/Lab1/Mux/tb_mux2t1_D.vhd|
+!i113 0
+R24
+R25
+Amixed
+R98
+R14
+R15
+DEx4 work 11 tb_mux2t1_d 0 22 dJS;55z@aY4a[Q[aQ[I=31
+!i122 398
+l48
+R114
+VAzkXknfJnHWmIh9[^Q@NT0
+!s100 jaho`2n1STbXPHNJighTE1
+R19
+32
+R20
+!i10b 1
+R21
+R118
+R119
+!i113 0
+R24
+R25
+Etb_mux2t1_n
+Z120 w1738885362
+R98
+R14
+R15
+!i122 399
+R4
+Z121 8/home/eriza/CPRE381/Lab1/Mux/tb_mux2t1_N.vhd
+Z122 F/home/eriza/CPRE381/Lab1/Mux/tb_mux2t1_N.vhd
+l0
+R29
+V61N`L4P128TfU?QJRmmG`0
+!s100 Ql@U>ZB913aGlcVoTA^U83
+R19
+32
+R20
+!i10b 1
+R21
+Z123 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/Mux/tb_mux2t1_N.vhd|
+Z124 !s107 /home/eriza/CPRE381/Lab1/Mux/tb_mux2t1_N.vhd|
+!i113 0
+R24
+R25
+Amixed
+R98
+R14
+R15
+DEx4 work 11 tb_mux2t1_n 0 22 61N`L4P128TfU?QJRmmG`0
+!i122 399
+l49
+L26 57
+VdEWb32WedIA`ABT:8bNCh1
+!s100 3Dc?oi5PXTQjezTHf]cGh3
+R19
+32
+R20
+!i10b 1
+R21
+R123
+R124
+!i113 0
+R24
+R25
+Etb_notgn
+Z125 w1738886914
+R98
+R14
+R15
+!i122 401
+R4
+Z126 8/home/eriza/CPRE381/Lab1/OnesComp/tb_notgn.vhd
+Z127 F/home/eriza/CPRE381/Lab1/OnesComp/tb_notgn.vhd
+l0
+R29
+VjgB2=Nl;lg:8j0aYM:HSR0
+!s100 oOToW@JjhDaR>em0@TB2a0
+R19
+32
+R20
+!i10b 1
+R21
+Z128 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/OnesComp/tb_notgn.vhd|
+Z129 !s107 /home/eriza/CPRE381/Lab1/OnesComp/tb_notgn.vhd|
+!i113 0
+R24
+R25
+Amixed
+R98
+R14
+R15
+DEx4 work 8 tb_notgn 0 22 jgB2=Nl;lg:8j0aYM:HSR0
+!i122 401
+l45
+L26 44
+VHMoFemhHGKi9H>4>ZZo1B3
+!s100 PgdHZXR`4`7OTLBjINU0[2
+R19
+32
+R20
+!i10b 1
+R21
+R128
+R129
+!i113 0
+R24
+R25
+Etb_tpu_mv_element
+Z130 w1738883532
+R98
+R14
+R15
+!i122 392
+R4
+Z131 8/home/eriza/CPRE381/Lab1/tb_TPU_MV_Element.vhd
+Z132 F/home/eriza/CPRE381/Lab1/tb_TPU_MV_Element.vhd
+l0
+R37
+VQhecg@<]jdjTR_d4;l>>>3
+!s100 iW4^lQB<8A7Yh@;;4m:f]2
+R19
+32
+R20
+!i10b 1
+R21
+Z133 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/tb_TPU_MV_Element.vhd|
+Z134 !s107 /home/eriza/CPRE381/Lab1/tb_TPU_MV_Element.vhd|
+!i113 0
+R24
+R25
+Amixed
+R98
+R14
+R15
+DEx4 work 17 tb_tpu_mv_element 0 22 Qhecg@<]jdjTR_d4;l>>>3
+!i122 392
+l59
+L28 125
+Vl5lRgJGZcLH[AamOM@;hd0
+!s100 hX_ILhLZz[h4?GV_k]i2f0
+R19
+32
+R20
+!i10b 1
+R21
+R133
+R134
+!i113 0
+R24
+R25
+Etpu_mv_element
+Z135 w1738877777
+R13
+R14
+R15
+!i122 393
+R4
+Z136 8/home/eriza/CPRE381/Lab1/TPU_MV_Element.vhd
+Z137 F/home/eriza/CPRE381/Lab1/TPU_MV_Element.vhd
+l0
+L24 1
+V]9MdO?m?[JZ3JjakMWYBk1
+!s100 Oan5[g6PEML;U2o>_dSN00
+R19
+32
+R20
+!i10b 1
+R21
+Z138 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/TPU_MV_Element.vhd|
+Z139 !s107 /home/eriza/CPRE381/Lab1/TPU_MV_Element.vhd|
+!i113 0
+R24
+R25
+Astructure
+R13
+R14
+R15
+DEx4 work 14 tpu_mv_element 0 22 ]9MdO?m?[JZ3JjakMWYBk1
+!i122 393
+l85
+L38 104
+V5<BZUaYDN?ha]U`4E]hY^0
+!s100 FCmAjFWXGjLlhb;Rm=3A83
+R19
+32
+R20
+!i10b 1
+R21
+R138
+R139
+!i113 0
+R24
+R25
+Exorg2
+R82
+R14
+R15
+!i122 394
+R4
+Z140 8/home/eriza/CPRE381/Lab1/xorg2.vhd
+Z141 F/home/eriza/CPRE381/Lab1/xorg2.vhd
+l0
+R37
+V]nRm43OKZ32f958@JoPK80
+!s100 [hI[mXFH4_j16U;>U1Lfn2
+R19
+32
+R20
+!i10b 1
+R21
+Z142 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/Lab1/xorg2.vhd|
+Z143 !s107 /home/eriza/CPRE381/Lab1/xorg2.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R14
+R15
+DEx4 work 5 xorg2 0 22 ]nRm43OKZ32f958@JoPK80
+!i122 394
+l32
+R40
+Vgh7bYI5aJE]odJ7>7;=<U3
+!s100 Z6[FAPS4fBLB`F?OO<AY72
+R19
+32
+R20
+!i10b 1
+R21
+R142
+R143
+!i113 0
+R24
+R25

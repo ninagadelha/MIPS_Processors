@@ -1,0 +1,61 @@
+[N
+8
+2
+11 fulladder_n
+5
+8 mux2t1_n
+4
+1 N
+7
+5 mixed
+8
+1 n
+6
+10 fetchlogic
+1
+86 /home/ngadelha/CPRE_3810/proj_p1/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/work
+3
+10 structural
+]
+[G
+1
+6
+7
+1
+8
+1
+0
+32
+0
+0 0
+0
+0
+]
+[G
+1
+2
+3
+1
+4
+1
+0
+32
+0
+0 0
+0
+0
+]
+[G
+1
+5
+3
+1
+4
+1
+0
+32
+0
+0 0
+0
+0
+]

@@ -1,0 +1,243 @@
+/home/eriza/CPRE381/Lab2/RegFile/mips_reg_file.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/RegFile/mips_reg_file.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity mips_reg_file
+-- Compiling architecture structural of mips_reg_file
+
+} {} {}} /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/notgn.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/notgn.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity notgn
+-- Compiling architecture structural of notgn
+
+} {} {}} /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/mux2t1_N.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/mux2t1_N.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity mux2t1_N
+-- Compiling architecture structural of mux2t1_N
+
+} {} {}} /home/eriza/CPRE381/Lab2/RegFile/tb_Nbit_Register.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/RegFile/tb_Nbit_Register.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity tb_Nbit_Register
+-- Compiling architecture behavior of tb_Nbit_Register
+
+} {} {}} /home/eriza/CPRE381/Lab2/tb_dffg.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/tb_dffg.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity tb_dffg
+-- Compiling architecture behavior of tb_dffg
+
+} {} {}} /home/eriza/CPRE381/Lab2/RegFile/tb_decoder_5to32.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/RegFile/tb_decoder_5to32.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity tb_decoder_5to32
+-- Compiling architecture behavior of tb_decoder_5to32
+
+} {} {}} /home/eriza/CPRE381/Lab2/RegFile/tb_mux_32to1.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/RegFile/tb_mux_32to1.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity tb_mux_32to1
+-- Compiling architecture behavior of tb_mux_32to1
+
+} {} {}} /home/eriza/CPRE381/Lab2/Extenders/tb_mips_extender.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/Extenders/tb_mips_extender.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity tb_MIPS_Extender
+-- Compiling architecture behavior of tb_MIPS_Extender
+
+} {} {}} /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/tb_ALU_with_Immediate.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/tb_ALU_with_Immediate.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity tb_ALU_with_Immediate
+-- Compiling architecture behavior of tb_ALU_with_Immediate
+
+} {} {}} /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/FullAdder_N.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/FullAdder_N.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity FullAdder_N
+-- Compiling architecture structural of FullAdder_N
+
+} {} {}} /home/eriza/CPRE381/Lab2/MySecondMIPSDatapath/tb_mips_processor.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MySecondMIPSDatapath/tb_mips_processor.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity tb_mips_processor
+-- Compiling architecture behavior of tb_mips_processor
+
+} {} {}} /home/eriza/CPRE381/Lab2/RegFile/tb_mips_reg_file.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/RegFile/tb_mips_reg_file.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity tb_mips_reg_file
+-- Compiling architecture behavior of tb_mips_reg_file
+
+} {} {}} /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/ALU_with_Immediate.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/ALU_with_Immediate.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity ALU_with_Immediate
+-- Compiling architecture structural of ALU_with_Immediate
+
+} {} {}} /home/eriza/CPRE381/Lab2/Memory/tb_dmem.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/Memory/tb_dmem.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity tb_dmem
+-- Compiling architecture behavior of tb_dmem
+
+} {} {}} /home/eriza/CPRE381/Lab2/MySecondMIPSDatapath/mips_processor.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MySecondMIPSDatapath/mips_processor.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity mips_processor
+-- Compiling architecture Structural of mips_processor
+
+} {} {}} /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/mips_datapath.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/mips_datapath.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity mips_datapath
+-- Compiling architecture structural of mips_datapath
+
+} {} {}} /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/AddSub_N.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/AddSub_N.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity AddSub_N
+-- Compiling architecture structural of AddSub_N
+
+} {} {}} /home/eriza/CPRE381/Lab2/RegFile/Nbit_Register.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/RegFile/Nbit_Register.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity Nbit_Register
+-- Compiling architecture structural of Nbit_Register
+
+} {} {}} /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/mux2t1.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/mux2t1.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity mux2t1
+-- Compiling architecture structural of mux2t1
+
+} {} {}} /home/eriza/CPRE381/Lab2/RegFile/mux_32to1.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/RegFile/mux_32to1.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity mux_32to1
+-- Compiling architecture dataflow of mux_32to1
+
+} {} {}} /home/eriza/CPRE381/Lab2/RegFile/decoder_5to32.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/RegFile/decoder_5to32.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity decoder_5to32
+-- Compiling architecture dataflow of decoder_5to32
+
+} {} {}} /home/eriza/CPRE381/Lab2/mem.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/mem.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity mem
+-- Compiling architecture rtl of mem
+
+} {} {}} /home/eriza/CPRE381/Lab2/dffg.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/dffg.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity dffg
+-- Compiling architecture mixed of dffg
+
+} {} {}} /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/org2.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/org2.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity org2
+-- Compiling architecture dataflow of org2
+
+} {} {}} /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/xorg2.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/xorg2.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity xorg2
+-- Compiling architecture dataflow of xorg2
+
+} {} {}} /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/FullAdder.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/FullAdder.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity FullAdder
+-- Compiling architecture structural of FullAdder
+
+} {} {}} /home/eriza/CPRE381/Lab2/Extenders/mips_extender.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/Extenders/mips_extender.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity MIPS_Extender
+-- Compiling architecture Behavioral of MIPS_Extender
+
+} {} {}} /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/andg2.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/andg2.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity andg2
+-- Compiling architecture dataflow of andg2
+
+} {} {}} /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/invg.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/invg.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity invg
+-- Compiling architecture dataflow of invg
+
+} {} {}} /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/tb_mips_datapath.vhd {1 {vcom -work work -2002 -explicit -vopt -stats=none /home/eriza/CPRE381/Lab2/MyFirstMIPSDatapath/tb_mips_datapath.vhd
+QuestaSim-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity tb_mips_datapath
+-- Compiling architecture behavior of tb_mips_datapath
+
+} {} {}}

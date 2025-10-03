@@ -1,0 +1,1831 @@
+m255
+K4
+z2
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+Z2 !s12c _opt2
+R1
+Z3 !s12c _opt1
+R1
+R0
+R1
+R0
+R1
+R3
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R3
+R1
+R2
+R1
+R0
+R1
+R3
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R3
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+R3
+R1
+R2
+R1
+R0
+R1
+R3
+R1
+R3
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R3
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+!s11e vcom 2024.2 2024.05, May 20 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z4 d/home/eriza/CPRE381/Lab2
+T_opt
+!s110 1743782759
+VK@eH`Ik>YE5FUG9bfE=el2
+04 13 5 work tb_fetchlogic mixed 1
+=1-7486e228a247-67f00367-7185a-d986
+R1
+Z5 !s12f OEM100
+Z6 !s12b OEM100
+Z7 !s124 OEM100
+Z8 !s135 nogc
+Z9 o-quiet -auto_acc_if_foreign -work work +acc
+Z10 tCvgOpt 0
+n@_opt
+Z11 OL;O;2024.2;79
+R4
+T_opt1
+!s110 1743604324
+Ve<OKI:2eTZIncJ[e<_66[0
+04 5 5 work tb_pc mixed 1
+=1-0050569b322b-67ed4a64-78c7d-399c
+R1
+R5
+R6
+R7
+R8
+R9
+R10
+n@_opt1
+R11
+R4
+T_opt2
+!s110 1743780597
+V;KCB2QOmFkKFn]dkn^Q::0
+04 15 5 work tb_controllogic mixed 1
+=1-7486e228a247-67effaf5-cc11-c5ab
+R1
+R5
+R6
+R7
+R8
+R9
+R10
+n@_opt2
+R11
+R4
+Eaddsub_n
+Z12 w1743550085
+Z13 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z14 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 1038
+Z15 d/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src
+Z16 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/AddSub_N.vhd
+Z17 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/AddSub_N.vhd
+l0
+Z18 L21 1
+V`9hIeI8zm5>7m@[][SfFD1
+!s100 cK@6[Xzn:SZ4;Lc9>EF8V1
+Z19 OL;C;2024.2;79
+32
+Z20 !s110 1744989213
+!i10b 1
+Z21 !s108 1744989213.000000
+Z22 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/AddSub_N.vhd|
+Z23 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/AddSub_N.vhd|
+!i113 0
+Z24 o-work work -2002 -explicit
+Z25 tExplicit 1 CvgOpt 0
+Astructural
+R13
+R14
+DEx4 work 8 addsub_n 0 22 `9hIeI8zm5>7m@[][SfFD1
+!i122 1038
+l66
+L33 64
+Va7b7@o1KF>j0[>CbC`a;D3
+!s100 5jeSmG[=h=oKZ?f`H?hSH3
+R19
+32
+R20
+!i10b 1
+R21
+R22
+R23
+!i113 0
+R24
+R25
+Ealu_logic
+R12
+R13
+R14
+!i122 1039
+R15
+Z26 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/ALU_Logic.vhd
+Z27 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/ALU_Logic.vhd
+l0
+Z28 L20 1
+V]molF@h4n]1kcYk<4z8;_0
+!s100 `C9i5oQ6he0aYa8W;<eI`0
+R19
+32
+R20
+!i10b 1
+R21
+Z29 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/ALU_Logic.vhd|
+Z30 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/ALU_Logic.vhd|
+!i113 0
+R24
+R25
+Abehavioral
+R13
+R14
+DEx4 work 9 alu_logic 0 22 ]molF@h4n]1kcYk<4z8;_0
+!i122 1039
+l34
+L33 49
+VGAMWN_`c^BO_Ib>6X5JCA3
+!s100 LF=d2JoV;E[XoRX_EFCYI0
+R19
+32
+R20
+!i10b 1
+R21
+R29
+R30
+!i113 0
+R24
+R25
+Ealu_with_immediate
+R12
+R13
+R14
+!i122 1040
+R15
+Z31 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/ALU_with_Immediate.vhd
+Z32 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/ALU_with_Immediate.vhd
+l0
+Z33 L22 1
+V82ZUKA26g75_gm?@jkmLM2
+!s100 an4X^RBTG2?oA`=ccMlVU3
+R19
+32
+R20
+!i10b 1
+R21
+Z34 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/ALU_with_Immediate.vhd|
+Z35 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/ALU_with_Immediate.vhd|
+!i113 0
+R24
+R25
+Astructural
+R13
+R14
+DEx4 work 18 alu_with_immediate 0 22 82ZUKA26g75_gm?@jkmLM2
+!i122 1040
+l64
+L36 57
+V8IoSTlj0VfAU1ZJSDWb0G0
+!s100 W_6C;k?c9DkZ1kjDV?bfH0
+R19
+32
+R20
+!i10b 1
+R21
+R34
+R35
+!i113 0
+R24
+R25
+Eandg2
+R12
+R13
+R14
+!i122 1049
+R15
+Z36 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/andg2.vhd
+Z37 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/andg2.vhd
+l0
+Z38 L23 1
+VlRF1X2AR494<^2b5EczMG2
+!s100 YT?bGzEmcFo:DlnoC^B4_0
+R19
+32
+R20
+!i10b 1
+R21
+Z39 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/andg2.vhd|
+Z40 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/andg2.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R13
+R14
+DEx4 work 5 andg2 0 22 lRF1X2AR494<^2b5EczMG2
+!i122 1049
+l32
+Z41 L31 6
+V;W?oPbX<ObC2SkM60=NoE2
+!s100 I`@Z@UBObS]<7m8bPgKUS1
+R19
+32
+R20
+!i10b 1
+R21
+R39
+R40
+!i113 0
+R24
+R25
+Ebarrel_shifter
+Z42 w1744990046
+R13
+R14
+!i122 1078
+R15
+Z43 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/BarrelShifter/barrel_shifter.vhd
+Z44 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/BarrelShifter/barrel_shifter.vhd
+l0
+Z45 L19 1
+V6Ahcnd]7WDlLjVn^c95IQ3
+!s100 7z_ZcEBo2oGcj;FYDgM7;2
+R19
+32
+Z46 !s110 1744990049
+!i10b 1
+Z47 !s108 1744990049.000000
+Z48 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/BarrelShifter/barrel_shifter.vhd|
+Z49 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/BarrelShifter/barrel_shifter.vhd|
+!i113 0
+R24
+R25
+Astructural
+R13
+R14
+Z50 DEx4 work 14 barrel_shifter 0 22 6Ahcnd]7WDlLjVn^c95IQ3
+!i122 1078
+l54
+L29 104
+VHl`DS0SBG?mkbDWo>4VOh3
+!s100 Ch<fN6=6Dj0WVo:h7e_Y30
+R19
+32
+R46
+!i10b 1
+R47
+R48
+R49
+!i113 0
+R24
+R25
+Ebasic_pipeline
+Z51 w1744986182
+Z52 DPx4 work 10 mips_types 0 22 YMg]di>;O?f<A8Qj88iQ22
+Z53 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+R13
+R14
+!i122 1072
+R15
+Z54 8/home/eriza/CPRE381/part 2 temp/Basic_Pipeline.vhd
+Z55 F/home/eriza/CPRE381/part 2 temp/Basic_Pipeline.vhd
+l0
+L28 1
+V41Kk]G1gVP52^HSH7`f;=2
+!s100 D8M9[Xa5`JS0hRk7Gf0jG2
+R19
+32
+Z56 !s110 1744989214
+!i10b 1
+Z57 !s108 1744989214.000000
+Z58 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/part 2 temp/Basic_Pipeline.vhd|
+Z59 !s107 /home/eriza/CPRE381/part 2 temp/Basic_Pipeline.vhd|
+!i113 0
+R24
+R25
+Astructure
+R52
+R53
+R13
+R14
+DEx4 work 14 basic_pipeline 0 22 41Kk]G1gVP52^HSH7`f;=2
+!i122 1072
+l284
+L40 572
+V=UboR_0oShHGCdQdZS]6Y1
+!s100 Y?BQS]G4cVR:LZlzHncl53
+R19
+32
+R56
+!i10b 1
+R57
+R58
+R59
+!i113 0
+R24
+R25
+Econtrollogic
+Z60 w1743792462
+R13
+R14
+!i122 1066
+R15
+Z61 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ControlLogic/controlLogic.vhd
+Z62 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ControlLogic/controlLogic.vhd
+l0
+Z63 L17 1
+V50YB_WP[Y<X5_e;J`RlGQ1
+!s100 RCIb5CLR;oa>K?2Bhm3>43
+R19
+32
+R56
+!i10b 1
+R57
+Z64 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ControlLogic/controlLogic.vhd|
+Z65 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ControlLogic/controlLogic.vhd|
+!i113 0
+R24
+R25
+Amixed
+R13
+R14
+DEx4 work 12 controllogic 0 22 50YB_WP[Y<X5_e;J`RlGQ1
+!i122 1066
+l38
+L37 596
+VjR=2V3]Ozzl?9;6=1D0cm1
+!s100 IO`Jb2GfZSg[nlfRH_]V^0
+R19
+32
+R56
+!i10b 1
+R57
+R64
+R65
+!i113 0
+R24
+R25
+Edecoder_5to32
+R12
+R13
+R14
+!i122 1058
+R15
+Z66 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/decoder_5to32.vhd
+Z67 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/decoder_5to32.vhd
+l0
+R18
+V?H][l<Lkj<W]hAYY9bLST2
+!s100 V`o9Ai^2dGggbZb0h<80=3
+R19
+32
+R20
+!i10b 1
+R21
+Z68 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/decoder_5to32.vhd|
+Z69 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/decoder_5to32.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R13
+R14
+DEx4 work 13 decoder_5to32 0 22 ?H][l<Lkj<W]hAYY9bLST2
+!i122 1058
+l29
+L28 38
+VMCz^6`1b6CnndDiENBPg81
+!s100 QZ<mY4<`0a]GI_gM2WM^;1
+R19
+32
+R20
+!i10b 1
+R21
+R68
+R69
+!i113 0
+R24
+R25
+Edffg
+R12
+R13
+R14
+!i122 1059
+R15
+Z70 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/dffg.vhd
+Z71 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/dffg.vhd
+l0
+R38
+VjgD_<UZ1zVBDW^mk^5TO10
+!s100 T4gcXQGMCgKJbn8XhBM;b0
+R19
+32
+R20
+!i10b 1
+R21
+Z72 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/dffg.vhd|
+Z73 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/dffg.vhd|
+!i113 0
+R24
+R25
+Amixed
+R13
+R14
+DEx4 work 4 dffg 0 22 jgD_<UZ1zVBDW^mk^5TO10
+!i122 1059
+l37
+L33 29
+Vf;Mb[CToCHDb6>olH_6Sd3
+!s100 iOdlTUid@@]UimFK_53^C1
+R19
+32
+R20
+!i10b 1
+R21
+R72
+R73
+!i113 0
+R24
+R25
+Efetchlogic
+R60
+R53
+R13
+R14
+!i122 1067
+R15
+Z74 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/FetchLogic/fetchLogic.vhd
+Z75 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/FetchLogic/fetchLogic.vhd
+l0
+Z76 L18 1
+VV]gDaWR4IIOlzOzClh9fC3
+!s100 SmDQ[fVA:PkWG_VcE0Z?U3
+R19
+32
+R56
+!i10b 1
+R57
+Z77 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/FetchLogic/fetchLogic.vhd|
+Z78 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/FetchLogic/fetchLogic.vhd|
+!i113 0
+R24
+R25
+Amixed
+R53
+R13
+R14
+DEx4 work 10 fetchlogic 0 22 V]gDaWR4IIOlzOzClh9fC3
+!i122 1067
+l76
+L33 94
+VQT<0=NUAX3]ff`g?LF6G:3
+!s100 i_9_;aUmUi=6i46UT2@NE0
+R19
+32
+R56
+!i10b 1
+R57
+R77
+R78
+!i113 0
+R24
+R25
+Efulladder
+R12
+R13
+R14
+!i122 1041
+R15
+Z79 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/FullAdder.vhd
+Z80 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/FullAdder.vhd
+l0
+R28
+VMm7@Bhm?Tf[KXnDPEODBU3
+!s100 oCUE8I=3DEAcJR7o_9_>@1
+R19
+32
+R20
+!i10b 1
+R21
+Z81 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/FullAdder.vhd|
+Z82 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/FullAdder.vhd|
+!i113 0
+R24
+R25
+Astructural
+R13
+R14
+DEx4 work 9 fulladder 0 22 Mm7@Bhm?Tf[KXnDPEODBU3
+!i122 1041
+l53
+L29 63
+VSL87]3QoHiCf46eX^DE^g2
+!s100 ITEaIF09]Mdh:dmCz:^KM2
+R19
+32
+R20
+!i10b 1
+R21
+R81
+R82
+!i113 0
+R24
+R25
+Efulladder_n
+R12
+R13
+R14
+!i122 1042
+R15
+Z83 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/FullAdder_N.vhd
+Z84 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/FullAdder_N.vhd
+l0
+R33
+V;2C^f?]UY7SQ55@[F_O9b1
+!s100 iEJ[dM;zWZ[khl5S1>ARJ1
+R19
+32
+R20
+!i10b 1
+R21
+Z85 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/FullAdder_N.vhd|
+Z86 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/FullAdder_N.vhd|
+!i113 0
+R24
+R25
+Astructural
+R13
+R14
+DEx4 work 11 fulladder_n 0 22 ;2C^f?]UY7SQ55@[F_O9b1
+!i122 1042
+l48
+L34 38
+Vb`e>TJ<fKHKnKJnRd0OE70
+!s100 SLCU>b16ZGeT`aGzHAbeV1
+R19
+32
+R20
+!i10b 1
+R21
+R85
+R86
+!i113 0
+R24
+R25
+Einvg
+R12
+R13
+R14
+!i122 1050
+R15
+Z87 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/invg.vhd
+Z88 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/invg.vhd
+l0
+R38
+Vi?8K<J8fz^65hSl<BCJfc2
+!s100 _XK?_^5z0Rm1<k12?;5R?2
+R19
+32
+R20
+!i10b 1
+R21
+Z89 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/invg.vhd|
+Z90 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/invg.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R13
+R14
+DEx4 work 4 invg 0 22 i?8K<J8fz^65hSl<BCJfc2
+!i122 1050
+l31
+L30 6
+V59WL2G3_iU9D3YcIf[eGI1
+!s100 bk7I76o8e1LURdoZEQb8H0
+R19
+32
+R20
+!i10b 1
+R21
+R89
+R90
+!i113 0
+R24
+R25
+Eload_handler
+Z91 w1743561394
+R53
+R13
+R14
+!i122 1064
+R15
+Z92 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/load_handler.vhd
+Z93 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/load_handler.vhd
+l0
+R28
+VWEJCWATIIY>EUi0IigY<>2
+!s100 T;G5ndlVzU<O0dmGHg:Q01
+R19
+32
+R56
+!i10b 1
+R57
+Z94 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/load_handler.vhd|
+Z95 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/load_handler.vhd|
+!i113 0
+R24
+R25
+Abehavioral
+R53
+R13
+R14
+DEx4 work 12 load_handler 0 22 WEJCWATIIY>EUi0IigY<>2
+!i122 1064
+l33
+L31 51
+V:T:THc=ijDL]2N04W?6B50
+!s100 0ScccjkOzf7C^Jd?7l<A>1
+R19
+32
+R56
+!i10b 1
+R57
+R94
+R95
+!i113 0
+R24
+R25
+Emem
+Z96 w1741300529
+R53
+R13
+R14
+!i122 117
+R15
+Z97 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/mem.vhd
+Z98 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/mem.vhd
+l0
+L8 1
+VCIA?Dj3Mm_l0m@`CClQMl0
+!s100 fRlcaiTJZJ1H;nZh;8=LI3
+R19
+32
+Z99 !s110 1743019515
+!i10b 1
+Z100 !s108 1743019515.000000
+Z101 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/mem.vhd|
+Z102 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/mem.vhd|
+!i113 0
+R24
+R25
+Artl
+R53
+R13
+R14
+DEx4 work 3 mem 0 22 CIA?Dj3Mm_l0m@`CClQMl0
+!i122 117
+l37
+L27 24
+VH8m[_WC46V;E>EkG3<H:a0
+!s100 OI8_3><BhDkT3l3n8`OXd3
+R19
+32
+R99
+!i10b 1
+R100
+R101
+R102
+!i113 0
+R24
+R25
+Emem_data
+R12
+R53
+R13
+R14
+!i122 1056
+R15
+Z103 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/Mem_Data.vhd
+Z104 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/Mem_Data.vhd
+l0
+Z105 L25 1
+ViezW]]Eljc?ElObj?i`Km0
+!s100 bD?dA9hnHgM2Q:IzUT6?32
+R19
+32
+R20
+!i10b 1
+R21
+Z106 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/Mem_Data.vhd|
+Z107 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/Mem_Data.vhd|
+!i113 0
+R24
+R25
+Artl
+R53
+R13
+R14
+DEx4 work 8 mem_data 0 22 iezW]]Eljc?ElObj?i`Km0
+!i122 1056
+l54
+L44 24
+VLJ<YZ`99E^h>F7U3`IIT[0
+!s100 4?cTZWXU]18ej_k8mUIX61
+R19
+32
+R20
+!i10b 1
+R21
+R106
+R107
+!i113 0
+R24
+R25
+Emem_inst
+R12
+R53
+R13
+R14
+!i122 1057
+R15
+Z108 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/Mem_Inst.vhd
+Z109 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/Mem_Inst.vhd
+l0
+R105
+VF?hCc4:gV1<?K>_XV;caZ3
+!s100 Qe3lRnMVD>ReiV14S2?oO2
+R19
+32
+R20
+!i10b 1
+R21
+Z110 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/Mem_Inst.vhd|
+Z111 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Memory/Mem_Inst.vhd|
+!i113 0
+R24
+R25
+Artl
+R53
+R13
+R14
+DEx4 work 8 mem_inst 0 22 F?hCc4:gV1<?K>_XV;caZ3
+!i122 1057
+l55
+L45 24
+VU:oAH[o_7C5`z2YMd8@hz3
+!s100 hWm0IhjLQ^1EJHajgM^A=3
+R19
+32
+R20
+!i10b 1
+R21
+R110
+R111
+!i113 0
+R24
+R25
+Emips_alu
+Z112 w1743703637
+R13
+R14
+!i122 1043
+R15
+Z113 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/MIPS_ALU.vhd
+Z114 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/MIPS_ALU.vhd
+l0
+R33
+VFe5G2Tn=cj<obQbI=5^G12
+!s100 d9m<FNZ=Y>12C0jiLGQ8N1
+R19
+32
+R20
+!i10b 1
+R21
+Z115 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/MIPS_ALU.vhd|
+Z116 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/MIPS_ALU.vhd|
+!i113 0
+R24
+R25
+Astructural
+R13
+R14
+DEx4 work 8 mips_alu 0 22 Fe5G2Tn=cj<obQbI=5^G12
+!i122 1043
+l168
+L37 382
+VBdkG<j4m7:]UHJ5EM6?M32
+!s100 O`onYE_R>A^kj_jB0Y4Oe2
+R19
+32
+R20
+!i10b 1
+R21
+R115
+R116
+!i113 0
+R24
+R25
+Emips_ext
+R12
+R13
+R14
+!i122 1048
+R15
+Z117 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Extender/MIPS_Ext.vhd
+Z118 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Extender/MIPS_Ext.vhd
+l0
+R33
+V7W7A<H`Y;SYG2J]6>oU;D3
+!s100 8RVlPa]FgKOfZ7`242?L_2
+R19
+32
+R20
+!i10b 1
+R21
+Z119 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Extender/MIPS_Ext.vhd|
+Z120 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Extender/MIPS_Ext.vhd|
+!i113 0
+R24
+R25
+Abehavioral
+R13
+R14
+DEx4 work 8 mips_ext 0 22 7W7A<H`Y;SYG2J]6>oU;D3
+!i122 1048
+l31
+L30 13
+V=m6AE31Lf_g;]W5?blMF62
+!s100 >eJ?hC;GbZfO^k4f1a5<o0
+R19
+32
+R20
+!i10b 1
+R21
+R119
+R120
+!i113 0
+R24
+R25
+Emips_extender
+w1740104739
+R13
+R14
+!i122 47
+R15
+Z121 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Extender/mips_extender.vhd
+Z122 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Extender/mips_extender.vhd
+l0
+R18
+Vdz>?cR4W`LfDQJEkUNQe90
+!s100 cf781A<ZAePDPAjgdh[]o0
+R19
+32
+Z123 !s110 1741368442
+!i10b 1
+Z124 !s108 1741368442.000000
+Z125 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Extender/mips_extender.vhd|
+Z126 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/Extender/mips_extender.vhd|
+!i113 0
+R24
+R25
+Abehavioral
+w0
+R13
+R14
+DEx4 work 13 mips_extender 0 22 dz>?cR4W`LfDQJEkUNQe90
+!i122 47
+l30
+L29 13
+VfTh_XkRR11a[>Wh9BQ1SD0
+!s100 ?EHAYDl03kLOb:T^3^LO_3
+R19
+32
+R123
+!i10b 1
+R124
+R125
+R126
+!i113 0
+R24
+R25
+Emips_processor
+Z127 w1743780815
+R52
+R53
+R13
+R14
+!i122 1063
+R15
+Z128 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/TopLevel/MIPS_Processor.vhd
+Z129 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/TopLevel/MIPS_Processor.vhd
+l0
+L27 1
+Vj4iKYek4T1HkWbbi1K@Vk0
+!s100 I:Z5<fc=]8Ki96>E5mZiD1
+R19
+32
+R56
+!i10b 1
+R57
+Z130 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/TopLevel/MIPS_Processor.vhd|
+Z131 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/TopLevel/MIPS_Processor.vhd|
+!i113 0
+R24
+R25
+Astructure
+R52
+R53
+R13
+R14
+DEx4 work 14 mips_processor 0 22 j4iKYek4T1HkWbbi1K@Vk0
+!i122 1063
+l240
+L39 378
+VlmGJKKZ<d;_B:BkDNhN?P0
+!s100 75m[QfV6K6DPJ^9d3B7>70
+R19
+32
+R56
+!i10b 1
+R57
+R130
+R131
+!i113 0
+R24
+R25
+Emips_reg_file
+Z132 w1740079940
+R13
+R14
+!i122 110
+R15
+Z133 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/MIPS_RegFile.vhd
+Z134 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/MIPS_RegFile.vhd
+l0
+R18
+VW7DQ6dP9Jj8m;Z1S>E2`H0
+!s100 ]zMTW^0@YK`eZB^X?bLU]2
+R19
+32
+Z135 !s110 1743019177
+!i10b 1
+Z136 !s108 1743019177.000000
+Z137 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/MIPS_RegFile.vhd|
+Z138 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/MIPS_RegFile.vhd|
+!i113 0
+R24
+R25
+Astructural
+R13
+R14
+DEx4 work 13 mips_reg_file 0 22 W7DQ6dP9Jj8m;Z1S>E2`H0
+!i122 110
+l65
+L34 72
+VEmzO9NBnO_OF6:z?K;E`k2
+!s100 GQz9CUafGcQj<Ng`R[VDU1
+R19
+32
+R135
+!i10b 1
+R136
+R137
+R138
+!i113 0
+R24
+R25
+Emips_regfile
+R12
+R13
+R14
+!i122 1060
+R15
+R133
+R134
+l0
+R18
+V_[Si;ce2JVVUW:k2_:9DF1
+!s100 J0GCF=P6WCTSHHzV[I<dh1
+R19
+32
+R56
+!i10b 1
+R21
+R137
+R138
+!i113 0
+R24
+R25
+Astructural
+R13
+R14
+DEx4 work 12 mips_regfile 0 22 _[Si;ce2JVVUW:k2_:9DF1
+!i122 1060
+l67
+L35 76
+VORYYgcF]j_Y7>APzaYC9A0
+!s100 QgZ6NfFfbR9V5G^C2^J]n3
+R19
+32
+R56
+!i10b 1
+R21
+R137
+R138
+!i113 0
+R24
+R25
+Pmips_types
+R13
+R14
+!i122 868
+Z139 w1743364687
+Z140 d/home/ngadelha/CPRE_3810/proj_p1/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src
+Z141 8/home/ngadelha/CPRE_3810/proj_p1/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/MIPS_types.vhd
+Z142 F/home/ngadelha/CPRE_3810/proj_p1/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/MIPS_types.vhd
+l0
+L15 14
+VYMg]di>;O?f<A8Qj88iQ22
+!s100 3W:i_OI=L7IiI[R7BZmV42
+R19
+32
+Z143 !s110 1743603642
+!i10b 1
+Z144 !s108 1743603642.000000
+Z145 !s90 -reportprogress|300|-work|work|/home/ngadelha/CPRE_3810/proj_p1/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/MIPS_types.vhd|
+Z146 !s107 /home/ngadelha/CPRE_3810/proj_p1/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/MIPS_types.vhd|
+!i113 0
+Z147 o-work work
+R25
+Bbody
+R52
+R13
+R14
+!i122 868
+l0
+L30 3
+Va6YB9F]gn=Z6Zz5DASU5H1
+!s100 FECOKC0]<aNBlMmNc=[M10
+R19
+32
+R143
+!i10b 1
+R144
+R145
+R146
+!i113 0
+R147
+R25
+Emux2t1
+R12
+R13
+R14
+!i122 1051
+R15
+Z148 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/mux2t1.vhd
+Z149 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/mux2t1.vhd
+l0
+R18
+VgAd=d5GCmc1PHj=YA4h`73
+!s100 VOVP=182FgSng_IJE<;O^1
+R19
+32
+R20
+!i10b 1
+R21
+Z150 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/mux2t1.vhd|
+Z151 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/mux2t1.vhd|
+!i113 0
+R24
+R25
+Astructural
+R13
+R14
+DEx4 work 6 mux2t1 0 22 gAd=d5GCmc1PHj=YA4h`73
+!i122 1051
+l59
+L29 61
+VN97aY2kY;EJX[:C=giVie2
+!s100 >gjgVNHZTh2:[N^gR[7X`3
+R19
+32
+R20
+!i10b 1
+R21
+R150
+R151
+!i113 0
+R24
+R25
+Emux2t1_n
+R12
+R13
+R14
+!i122 1052
+R15
+Z152 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/mux2t1_N.vhd
+Z153 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/mux2t1_N.vhd
+l0
+R18
+Vj4KY:hV0kO?@RQ]2:`P[U3
+!s100 BKZeKCAB2i6lge3>7TA3d3
+R19
+32
+R20
+!i10b 1
+R21
+Z154 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/mux2t1_N.vhd|
+Z155 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/mux2t1_N.vhd|
+!i113 0
+R24
+R25
+Astructural
+R13
+R14
+DEx4 work 8 mux2t1_n 0 22 j4KY:hV0kO?@RQ]2:`P[U3
+!i122 1052
+l39
+L30 21
+Vm1NdN>M>eeiaAFIM^6c8A1
+!s100 W>5MMWO2LBg`K8[P>h>Ye1
+R19
+32
+R20
+!i10b 1
+R21
+R154
+R155
+!i113 0
+R24
+R25
+Emux_32to1
+Z156 w1744988495
+R13
+R14
+!i122 1061
+R15
+Z157 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/mux_32to1.vhd
+Z158 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/mux_32to1.vhd
+l0
+R18
+Vd0lIhmLDD8H9`ocZn?O;T2
+!s100 8`4:HDQ>LN?AT;1QOJ=kL1
+R19
+32
+R56
+!i10b 1
+R57
+Z159 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/mux_32to1.vhd|
+Z160 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/mux_32to1.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R13
+R14
+DEx4 work 9 mux_32to1 0 22 d0lIhmLDD8H9`ocZn?O;T2
+!i122 1061
+l30
+L29 38
+VacL0e7iUzEk`9PiDGF@[c2
+!s100 gF7mgZIWlmEY@E`<hf;f92
+R19
+32
+R56
+!i10b 1
+R57
+R159
+R160
+!i113 0
+R24
+R25
+Enbit_register
+R12
+R13
+R14
+!i122 1062
+R15
+Z161 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/Nbit_Register.vhd
+Z162 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/Nbit_Register.vhd
+l0
+R18
+V<0Ud_S6Mbgm_PMo6fbeal1
+!s100 45eR;zT12Xa2em9La<`^l1
+R19
+32
+R56
+!i10b 1
+R57
+Z163 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/Nbit_Register.vhd|
+Z164 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/RegisterFile/Nbit_Register.vhd|
+!i113 0
+R24
+R25
+Astructural
+R13
+R14
+DEx4 work 13 nbit_register 0 22 <0Ud_S6Mbgm_PMo6fbeal1
+!i122 1062
+l44
+L32 27
+VfIkXzjBLEIH64lZohFoI83
+!s100 D[<][CaI0Z?j=YZPgz>XC3
+R19
+32
+R56
+!i10b 1
+R57
+R163
+R164
+!i113 0
+R24
+R25
+Enotgn
+R12
+R13
+R14
+!i122 1053
+R15
+Z165 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/notgn.vhd
+Z166 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/notgn.vhd
+l0
+R18
+Vc`GBo9f8DWMCQ03cj07S51
+!s100 U<L@[BUBnJ3RegMA>N3Uj1
+R19
+32
+R20
+!i10b 1
+R21
+Z167 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/notgn.vhd|
+Z168 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/notgn.vhd|
+!i113 0
+R24
+R25
+Astructural
+R13
+R14
+DEx4 work 5 notgn 0 22 c`GBo9f8DWMCQ03cj07S51
+!i122 1053
+l34
+L27 16
+V2aeR=G[l:I2QD;?E3i1WY1
+!s100 CdH2?R?[2bB[G<iT[ShPa3
+R19
+32
+R20
+!i10b 1
+R21
+R167
+R168
+!i113 0
+R24
+R25
+Eorg2
+R12
+R13
+R14
+!i122 1054
+R15
+Z169 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/org2.vhd
+Z170 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/org2.vhd
+l0
+R38
+VB2]3[a<V5f9`9eUg6`KhC1
+!s100 bGQ1F9eW^Q17OoL9h4g7z2
+R19
+32
+R20
+!i10b 1
+R21
+Z171 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/org2.vhd|
+Z172 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/org2.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R13
+R14
+DEx4 work 4 org2 0 22 B2]3[a<V5f9`9eUg6`KhC1
+!i122 1054
+l32
+R41
+VkAR2[YaYRaj6fWNP]W0nE3
+!s100 h5_AzR3TdRA0a_K=dQ>mI2
+R19
+32
+R20
+!i10b 1
+R21
+R171
+R172
+!i113 0
+R24
+R25
+Epc
+Z173 w1743701833
+R13
+R14
+!i122 1068
+R15
+Z174 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ProgramCounter/PC.vhd
+Z175 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ProgramCounter/PC.vhd
+l0
+R63
+V<4YA0:P?P_9QjYd<1RNV01
+!s100 ?nCE6@li6cD01le8YHCEd0
+R19
+32
+R56
+!i10b 1
+R57
+Z176 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ProgramCounter/PC.vhd|
+Z177 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ProgramCounter/PC.vhd|
+!i113 0
+R24
+R25
+Amixed
+R13
+R14
+DEx4 work 2 pc 0 22 <4YA0:P?P_9QjYd<1RNV01
+!i122 1068
+l49
+L26 41
+V06>Z?ME8lhWBnlRJQTZAQ2
+!s100 9n]3dAeLi2;l8Af<AfNS^3
+R19
+32
+R56
+!i10b 1
+R57
+R176
+R177
+!i113 0
+R24
+R25
+Etb_alu_logic
+R12
+R53
+R13
+R14
+!i122 1044
+R15
+Z178 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_ALU_Logic.vhd
+Z179 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_ALU_Logic.vhd
+l0
+R45
+V]=?Ckbjk=m7Q<JGEaK0AK2
+!s100 J9:LEf6mE`a>Td4[B16JR2
+R19
+32
+R20
+!i10b 1
+R21
+Z180 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_ALU_Logic.vhd|
+Z181 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_ALU_Logic.vhd|
+!i113 0
+R24
+R25
+Abehavior
+R53
+R13
+R14
+Z182 DEx4 work 12 tb_alu_logic 0 22 ]=?Ckbjk=m7Q<JGEaK0AK2
+!i122 1044
+l44
+L22 48
+VfT8b9n526XifR9^69_L[M3
+!s100 220GEB3YDdmjRN@;o5zNF1
+R19
+32
+R20
+!i10b 1
+R21
+R180
+R181
+!i113 0
+R24
+R25
+Asim
+DEx4 work 9 alu_logic 0 22 9nkzYTV=^XnDdn[lQF21V2
+R53
+R13
+R14
+R182
+!i122 205
+l33
+L22 38
+VSNzb37nAhg1H]SYMJIhM@0
+!s100 ngkRaceZL54E?K4KHaglz2
+R19
+32
+!s110 1743035421
+!i10b 1
+!s108 1743035421.000000
+R180
+R181
+!i113 0
+R24
+R25
+w1743035405
+Etb_alu_with_immediate
+Z183 w1743084782
+R13
+R14
+!i122 405
+R15
+Z184 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_ALU_with_immediate.vhd
+Z185 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_ALU_with_immediate.vhd
+l0
+R33
+VlS4FS2URY:<YFDNd@Z2_`3
+!s100 eVS^53fY[JTJ?a630PXm<0
+R19
+32
+Z186 !s110 1743086496
+!i10b 1
+Z187 !s108 1743086495.000000
+Z188 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_ALU_with_immediate.vhd|
+Z189 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_ALU_with_immediate.vhd|
+!i113 0
+R24
+R25
+Abehavior
+R13
+R14
+DEx4 work 21 tb_alu_with_immediate 0 22 lS4FS2URY:<YFDNd@Z2_`3
+!i122 405
+l50
+L25 71
+VFol?8N9MoclVjgGPfgGD71
+!s100 ?VeEieI0W?VMgS4Bb6GBM2
+R19
+32
+R186
+!i10b 1
+R187
+R188
+R189
+!i113 0
+R24
+R25
+Etb_barrel_shifter
+R12
+R13
+R14
+!i122 1047
+R15
+Z190 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/BarrelShifter/tb_barrel_shifter.vhd
+Z191 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/BarrelShifter/tb_barrel_shifter.vhd
+l0
+R18
+VY4]=f=0?2^b2dYjFV^Z8T2
+!s100 UhQoeD6<E8<VGNhla??8U2
+R19
+32
+R20
+!i10b 1
+R21
+Z192 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/BarrelShifter/tb_barrel_shifter.vhd|
+Z193 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/BarrelShifter/tb_barrel_shifter.vhd|
+!i113 0
+R24
+R25
+Abehavior
+R13
+R14
+DEx4 work 17 tb_barrel_shifter 0 22 Y4]=f=0?2^b2dYjFV^Z8T2
+!i122 1047
+l42
+L24 92
+VRM5[lmNl]o6I`Q:PbE<151
+!s100 ]1fHaoUHf7_QjzYmdGERH1
+R19
+32
+R20
+!i10b 1
+R21
+R192
+R193
+!i113 0
+R24
+R25
+Etb_controllogic
+R12
+R53
+R13
+R14
+!i122 1069
+R15
+Z194 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ControlLogic/tb_controlLogic.vhd
+Z195 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ControlLogic/tb_controlLogic.vhd
+l0
+R76
+VmSP;RP_oY:Xd]REz@A?7i3
+!s100 `M62bHbTZXia5?EdjRG;A1
+R19
+32
+R56
+!i10b 1
+R57
+Z196 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ControlLogic/tb_controlLogic.vhd|
+Z197 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ControlLogic/tb_controlLogic.vhd|
+!i113 0
+R24
+R25
+Amixed
+R53
+R13
+R14
+DEx4 work 15 tb_controllogic 0 22 mSP;RP_oY:Xd]REz@A?7i3
+!i122 1069
+l67
+L22 239
+ViIOK<Z_cZ3]MZ2c=ERRR[3
+!s100 J3>7H5j``;BW;XajNFE::1
+R19
+32
+R56
+!i10b 1
+R57
+R196
+R197
+!i113 0
+R24
+R25
+Etb_fetchlogic
+R60
+R53
+R13
+R14
+!i122 1070
+R15
+Z198 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/FetchLogic/tb_fetchLogic.vhd
+Z199 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/FetchLogic/tb_fetchLogic.vhd
+l0
+R76
+V0>6^0W86cU6d619SV1heb3
+!s100 n2ShBPi3W`9@X^I?I^Zjz2
+R19
+32
+R56
+!i10b 1
+R57
+Z200 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/FetchLogic/tb_fetchLogic.vhd|
+Z201 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/FetchLogic/tb_fetchLogic.vhd|
+!i113 0
+R24
+R25
+Amixed
+R53
+R13
+R14
+DEx4 work 13 tb_fetchlogic 0 22 0>6^0W86cU6d619SV1heb3
+!i122 1070
+l50
+L21 130
+VR^o?>SHFI<2cOclQILhG80
+!s100 B?]fgVRGg[W=FQLd4T^PW3
+R19
+32
+R56
+!i10b 1
+R57
+R200
+R201
+!i113 0
+R24
+R25
+Etb_load_handler
+R12
+R53
+R13
+R14
+!i122 1065
+R15
+Z202 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_load_handler.vhd
+Z203 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_load_handler.vhd
+l0
+R28
+VdmdJ=0_eheODho2M83[662
+!s100 ZLiYR6F04J>`@iUa320mL1
+R19
+32
+R56
+!i10b 1
+R57
+Z204 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_load_handler.vhd|
+Z205 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_load_handler.vhd|
+!i113 0
+R24
+R25
+Abehavior
+R53
+R13
+R14
+DEx4 work 15 tb_load_handler 0 22 dmdJ=0_eheODho2M83[662
+!i122 1065
+l41
+L23 76
+V8NZW@hkMkKn=K3jf1I1;O3
+!s100 A2ZbaI:4XeRHaU:X4?hRm3
+R19
+32
+R56
+!i10b 1
+R57
+R204
+R205
+!i113 0
+R24
+R25
+Etb_mips_alu
+R12
+R53
+R13
+R14
+!i122 1045
+R15
+Z206 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_MIPS_ALU.vhd
+Z207 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_MIPS_ALU.vhd
+l0
+R38
+VX2Zj]V7mCAREec4K?RfRm1
+!s100 i3]::O;Nie?`4nG3[iV][2
+R19
+32
+R20
+!i10b 1
+R21
+Z208 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_MIPS_ALU.vhd|
+Z209 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ALU/tb_MIPS_ALU.vhd|
+!i113 0
+R24
+R25
+Abehavior
+R53
+R13
+R14
+DEx4 work 11 tb_mips_alu 0 22 X2Zj]V7mCAREec4K?RfRm1
+!i122 1045
+l54
+L26 140
+VT_8>^;fP]DCS5o>3g44nQ3
+!s100 7cXa=Q@H^5cZ;Uf4e5Wn`3
+R19
+32
+R20
+!i10b 1
+R21
+R208
+R209
+!i113 0
+R24
+R25
+Etb_pc
+R173
+R53
+R13
+R14
+!i122 1071
+R15
+Z210 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ProgramCounter/tb_PC.vhd
+Z211 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ProgramCounter/tb_PC.vhd
+l0
+R76
+V]>NWB7>]>Y@Nhj1NW;7:b2
+!s100 BBJI]S@3az<0J:o`4^6Ph2
+R19
+32
+R56
+!i10b 1
+R57
+Z212 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ProgramCounter/tb_PC.vhd|
+Z213 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/ProgramCounter/tb_PC.vhd|
+!i113 0
+R24
+R25
+Amixed
+R53
+R13
+R14
+DEx4 work 5 tb_pc 0 22 ]>NWB7>]>Y@Nhj1NW;7:b2
+!i122 1071
+l40
+L22 47
+VTKSnmMZ>;gNaR]bZPJB8]0
+!s100 iDHQA0GF^MeaAm>iHkmKo0
+R19
+32
+R56
+!i10b 1
+R57
+R212
+R213
+!i113 0
+R24
+R25
+Exorg2
+R12
+R13
+R14
+!i122 1055
+R15
+Z214 8/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/xorg2.vhd
+Z215 F/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/xorg2.vhd
+l0
+R38
+V]nRm43OKZ32f958@JoPK80
+!s100 [hI[mXFH4_j16U;>U1Lfn2
+R19
+32
+R20
+!i10b 1
+R21
+Z216 !s90 -reportprogress|300|-work|work|-2002|-explicit|-vopt|-stats=none|/home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/xorg2.vhd|
+Z217 !s107 /home/eriza/CPRE381/i-hate-cpre-381-part-1/cpre381-toolflow/proj/src/LowLevel/xorg2.vhd|
+!i113 0
+R24
+R25
+Adataflow
+R13
+R14
+DEx4 work 5 xorg2 0 22 ]nRm43OKZ32f958@JoPK80
+!i122 1055
+l32
+R41
+Vgh7bYI5aJE]odJ7>7;=<U3
+!s100 Z6[FAPS4fBLB`F?OO<AY72
+R19
+32
+R20
+!i10b 1
+R21
+R216
+R217
+!i113 0
+R24
+R25
